@@ -1,0 +1,211 @@
+{
+  "slug": "flint-1.1",
+  "name": "flint-1.1",
+  "description": "Recursive's mixture-of-experts model for coding agents, with 39.8B total parameters, about 2.5B active per token, and a 256K context window.",
+  "source_url": "https://ollama.com/library/flint-1.1",
+  "status": "active",
+  "availability": "local",
+  "capabilities": [
+    "thinking",
+    "tools"
+  ],
+  "applications": [
+    "Claude Code",
+    "Hermes Agent",
+    "OpenClaw",
+    "OpenCode"
+  ],
+  "pulls": 1248,
+  "tag_count": 7,
+  "source_updated_at": "2026-12-02T15:25:00Z",
+  "parameter_sizes": [
+    "40b-a2b"
+  ],
+  "min_download_size_bytes": 24000000000,
+  "max_download_size_bytes": 80000000000,
+  "max_context_window": 256000,
+  "categories": [
+    "chat",
+    "coding",
+    "tools",
+    "reasoning"
+  ],
+  "input_modalities": [
+    "text"
+  ],
+  "quantizations": [
+    "BF16",
+    "NVFP4",
+    "Q4_K_M"
+  ],
+  "local_variant_count": 7,
+  "cloud_variant_count": 0,
+  "default_variant": {
+    "ref": "flint-1.1:latest",
+    "tag": "latest",
+    "digest": "22c022c4cf91",
+    "availability": "local",
+    "download_size_bytes": 24000000000,
+    "parameter": null,
+    "quantization": null,
+    "context_window": 256000,
+    "input_modalities": [
+      "text"
+    ],
+    "source_updated_at": null,
+    "is_default": true
+  },
+  "smallest_local_variant": {
+    "ref": "flint-1.1:40b-a2b",
+    "tag": "40b-a2b",
+    "digest": "22c022c4cf91",
+    "availability": "local",
+    "download_size_bytes": 24000000000,
+    "parameter": {
+      "raw": "40b-a2b",
+      "total_billion": 40.0,
+      "active_billion": 2.0
+    },
+    "quantization": null,
+    "context_window": 256000,
+    "input_modalities": [
+      "text"
+    ],
+    "source_updated_at": null,
+    "is_default": false
+  },
+  "cloud_variant": null,
+  "family": null,
+  "license": null,
+  "variants": [
+    {
+      "ref": "flint-1.1:40b-a2b",
+      "tag": "40b-a2b",
+      "digest": "22c022c4cf91",
+      "availability": "local",
+      "download_size_bytes": 24000000000,
+      "parameter": {
+        "raw": "40b-a2b",
+        "total_billion": 40.0,
+        "active_billion": 2.0
+      },
+      "quantization": null,
+      "context_window": 256000,
+      "input_modalities": [
+        "text"
+      ],
+      "source_updated_at": null,
+      "is_default": false
+    },
+    {
+      "ref": "flint-1.1:40b-a2b-bf16",
+      "tag": "40b-a2b-bf16",
+      "digest": "16e14e9594bd",
+      "availability": "local",
+      "download_size_bytes": 80000000000,
+      "parameter": {
+        "raw": "40b-a2b",
+        "total_billion": 40.0,
+        "active_billion": 2.0
+      },
+      "quantization": "BF16",
+      "context_window": 256000,
+      "input_modalities": [
+        "text"
+      ],
+      "source_updated_at": null,
+      "is_default": false
+    },
+    {
+      "ref": "flint-1.1:40b-a2b-gguf-bf16",
+      "tag": "40b-a2b-gguf-bf16",
+      "digest": "0435d790d3e4",
+      "availability": "local",
+      "download_size_bytes": 80000000000,
+      "parameter": {
+        "raw": "40b-a2b",
+        "total_billion": 40.0,
+        "active_billion": 2.0
+      },
+      "quantization": "BF16",
+      "context_window": 256000,
+      "input_modalities": [
+        "text"
+      ],
+      "source_updated_at": null,
+      "is_default": false
+    },
+    {
+      "ref": "flint-1.1:40b-a2b-mlx-bf16",
+      "tag": "40b-a2b-mlx-bf16",
+      "digest": "416c9acf8531",
+      "availability": "local",
+      "download_size_bytes": 80000000000,
+      "parameter": {
+        "raw": "40b-a2b",
+        "total_billion": 40.0,
+        "active_billion": 2.0
+      },
+      "quantization": "BF16",
+      "context_window": 256000,
+      "input_modalities": [
+        "text"
+      ],
+      "source_updated_at": null,
+      "is_default": false
+    },
+    {
+      "ref": "flint-1.1:40b-a2b-nvfp4",
+      "tag": "40b-a2b-nvfp4",
+      "digest": "6b0c6f02bb3a",
+      "availability": "local",
+      "download_size_bytes": 24000000000,
+      "parameter": {
+        "raw": "40b-a2b",
+        "total_billion": 40.0,
+        "active_billion": 2.0
+      },
+      "quantization": "NVFP4",
+      "context_window": 256000,
+      "input_modalities": [
+        "text"
+      ],
+      "source_updated_at": null,
+      "is_default": false
+    },
+    {
+      "ref": "flint-1.1:40b-a2b-q4_K_M",
+      "tag": "40b-a2b-q4_K_M",
+      "digest": "30fdf40783d2",
+      "availability": "local",
+      "download_size_bytes": 24000000000,
+      "parameter": {
+        "raw": "40b-a2b",
+        "total_billion": 40.0,
+        "active_billion": 2.0
+      },
+      "quantization": "Q4_K_M",
+      "context_window": 256000,
+      "input_modalities": [
+        "text"
+      ],
+      "source_updated_at": null,
+      "is_default": false
+    },
+    {
+      "ref": "flint-1.1:latest",
+      "tag": "latest",
+      "digest": "22c022c4cf91",
+      "availability": "local",
+      "download_size_bytes": 24000000000,
+      "parameter": null,
+      "quantization": null,
+      "context_window": 256000,
+      "input_modalities": [
+        "text"
+      ],
+      "source_updated_at": null,
+      "is_default": true
+    }
+  ]
+}
