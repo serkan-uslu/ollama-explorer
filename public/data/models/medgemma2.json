@@ -1,0 +1,449 @@
+{
+  "slug": "medgemma2",
+  "name": "medgemma2",
+  "description": "Google's most advanced open model for health AI, built for real-world clinical workflows.",
+  "source_url": "https://ollama.com/library/medgemma2",
+  "status": "active",
+  "availability": "local",
+  "capabilities": [
+    "audio",
+    "thinking",
+    "tools",
+    "vision"
+  ],
+  "applications": [
+    "Claude Code",
+    "Hermes Agent",
+    "OpenClaw",
+    "OpenCode"
+  ],
+  "pulls": 2736,
+  "tag_count": 18,
+  "source_updated_at": "2026-12-03T07:01:00Z",
+  "parameter_sizes": [
+    "e4b",
+    "26b",
+    "26b-a4b"
+  ],
+  "min_download_size_bytes": 6600000000,
+  "max_download_size_bytes": 52000000000,
+  "max_context_window": 256000,
+  "categories": [
+    "chat",
+    "coding",
+    "vision",
+    "tools",
+    "reasoning",
+    "audio"
+  ],
+  "input_modalities": [
+    "image",
+    "text"
+  ],
+  "quantizations": [
+    "BF16",
+    "MXFP8",
+    "NVFP4",
+    "Q4_K_M",
+    "Q8_0"
+  ],
+  "local_variant_count": 18,
+  "cloud_variant_count": 0,
+  "default_variant": {
+    "ref": "medgemma2:latest",
+    "tag": "latest",
+    "digest": "e1edb68ac54b",
+    "availability": "local",
+    "download_size_bytes": null,
+    "parameter": null,
+    "quantization": null,
+    "context_window": 128000,
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "source_updated_at": null,
+    "is_default": true
+  },
+  "smallest_local_variant": {
+    "ref": "medgemma2:e4b-q4_K_M",
+    "tag": "e4b-q4_K_M",
+    "digest": "a08adf230cf2",
+    "availability": "local",
+    "download_size_bytes": 6600000000,
+    "parameter": {
+      "raw": "e4b",
+      "total_billion": null,
+      "active_billion": 4.0
+    },
+    "quantization": "Q4_K_M",
+    "context_window": 128000,
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "source_updated_at": null,
+    "is_default": false
+  },
+  "cloud_variant": null,
+  "family": null,
+  "license": null,
+  "variants": [
+    {
+      "ref": "medgemma2:26b",
+      "tag": "26b",
+      "digest": "2200e96dd555",
+      "availability": "local",
+      "download_size_bytes": null,
+      "parameter": {
+        "raw": "26b",
+        "total_billion": 26.0,
+        "active_billion": null
+      },
+      "quantization": null,
+      "context_window": 256000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "source_updated_at": null,
+      "is_default": false
+    },
+    {
+      "ref": "medgemma2:26b-a4b",
+      "tag": "26b-a4b",
+      "digest": "2200e96dd555",
+      "availability": "local",
+      "download_size_bytes": null,
+      "parameter": {
+        "raw": "26b-a4b",
+        "total_billion": 26.0,
+        "active_billion": 4.0
+      },
+      "quantization": null,
+      "context_window": 256000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "source_updated_at": null,
+      "is_default": false
+    },
+    {
+      "ref": "medgemma2:26b-bf16",
+      "tag": "26b-bf16",
+      "digest": "db104a633643",
+      "availability": "local",
+      "download_size_bytes": 52000000000,
+      "parameter": {
+        "raw": "26b",
+        "total_billion": 26.0,
+        "active_billion": null
+      },
+      "quantization": "BF16",
+      "context_window": 256000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "source_updated_at": null,
+      "is_default": false
+    },
+    {
+      "ref": "medgemma2:26b-gguf-bf16",
+      "tag": "26b-gguf-bf16",
+      "digest": "4f4246b835de",
+      "availability": "local",
+      "download_size_bytes": 52000000000,
+      "parameter": {
+        "raw": "26b",
+        "total_billion": 26.0,
+        "active_billion": null
+      },
+      "quantization": "BF16",
+      "context_window": 256000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "source_updated_at": null,
+      "is_default": false
+    },
+    {
+      "ref": "medgemma2:26b-mlx-bf16",
+      "tag": "26b-mlx-bf16",
+      "digest": "7657897cf2c9",
+      "availability": "local",
+      "download_size_bytes": 52000000000,
+      "parameter": {
+        "raw": "26b",
+        "total_billion": 26.0,
+        "active_billion": null
+      },
+      "quantization": "BF16",
+      "context_window": 256000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "source_updated_at": null,
+      "is_default": false
+    },
+    {
+      "ref": "medgemma2:26b-mxfp8",
+      "tag": "26b-mxfp8",
+      "digest": "501703c1aeee",
+      "availability": "local",
+      "download_size_bytes": 27000000000,
+      "parameter": {
+        "raw": "26b",
+        "total_billion": 26.0,
+        "active_billion": null
+      },
+      "quantization": "MXFP8",
+      "context_window": 256000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "source_updated_at": null,
+      "is_default": false
+    },
+    {
+      "ref": "medgemma2:26b-nvfp4",
+      "tag": "26b-nvfp4",
+      "digest": "b222f051d275",
+      "availability": "local",
+      "download_size_bytes": 18000000000,
+      "parameter": {
+        "raw": "26b",
+        "total_billion": 26.0,
+        "active_billion": null
+      },
+      "quantization": "NVFP4",
+      "context_window": 256000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "source_updated_at": null,
+      "is_default": false
+    },
+    {
+      "ref": "medgemma2:26b-q4_K_M",
+      "tag": "26b-q4_K_M",
+      "digest": "7c9577954411",
+      "availability": "local",
+      "download_size_bytes": 19000000000,
+      "parameter": {
+        "raw": "26b",
+        "total_billion": 26.0,
+        "active_billion": null
+      },
+      "quantization": "Q4_K_M",
+      "context_window": 256000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "source_updated_at": null,
+      "is_default": false
+    },
+    {
+      "ref": "medgemma2:26b-q8_0",
+      "tag": "26b-q8_0",
+      "digest": "602d076847ed",
+      "availability": "local",
+      "download_size_bytes": 28000000000,
+      "parameter": {
+        "raw": "26b",
+        "total_billion": 26.0,
+        "active_billion": null
+      },
+      "quantization": "Q8_0",
+      "context_window": 256000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "source_updated_at": null,
+      "is_default": false
+    },
+    {
+      "ref": "medgemma2:e4b",
+      "tag": "e4b",
+      "digest": "e1edb68ac54b",
+      "availability": "local",
+      "download_size_bytes": null,
+      "parameter": {
+        "raw": "e4b",
+        "total_billion": null,
+        "active_billion": 4.0
+      },
+      "quantization": null,
+      "context_window": 128000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "source_updated_at": null,
+      "is_default": false
+    },
+    {
+      "ref": "medgemma2:e4b-bf16",
+      "tag": "e4b-bf16",
+      "digest": "e29010f6bbae",
+      "availability": "local",
+      "download_size_bytes": 16000000000,
+      "parameter": {
+        "raw": "e4b",
+        "total_billion": null,
+        "active_billion": 4.0
+      },
+      "quantization": "BF16",
+      "context_window": 128000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "source_updated_at": null,
+      "is_default": false
+    },
+    {
+      "ref": "medgemma2:e4b-gguf-bf16",
+      "tag": "e4b-gguf-bf16",
+      "digest": "af66b3567f8e",
+      "availability": "local",
+      "download_size_bytes": 16000000000,
+      "parameter": {
+        "raw": "e4b",
+        "total_billion": null,
+        "active_billion": 4.0
+      },
+      "quantization": "BF16",
+      "context_window": 128000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "source_updated_at": null,
+      "is_default": false
+    },
+    {
+      "ref": "medgemma2:e4b-mlx-bf16",
+      "tag": "e4b-mlx-bf16",
+      "digest": "b9669d4c9e6a",
+      "availability": "local",
+      "download_size_bytes": 16000000000,
+      "parameter": {
+        "raw": "e4b",
+        "total_billion": null,
+        "active_billion": 4.0
+      },
+      "quantization": "BF16",
+      "context_window": 128000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "source_updated_at": null,
+      "is_default": false
+    },
+    {
+      "ref": "medgemma2:e4b-mxfp8",
+      "tag": "e4b-mxfp8",
+      "digest": "7002e736bf48",
+      "availability": "local",
+      "download_size_bytes": 11000000000,
+      "parameter": {
+        "raw": "e4b",
+        "total_billion": null,
+        "active_billion": 4.0
+      },
+      "quantization": "MXFP8",
+      "context_window": 128000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "source_updated_at": null,
+      "is_default": false
+    },
+    {
+      "ref": "medgemma2:e4b-nvfp4",
+      "tag": "e4b-nvfp4",
+      "digest": "905b7443d11d",
+      "availability": "local",
+      "download_size_bytes": 7500000000,
+      "parameter": {
+        "raw": "e4b",
+        "total_billion": null,
+        "active_billion": 4.0
+      },
+      "quantization": "NVFP4",
+      "context_window": 128000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "source_updated_at": null,
+      "is_default": false
+    },
+    {
+      "ref": "medgemma2:e4b-q4_K_M",
+      "tag": "e4b-q4_K_M",
+      "digest": "a08adf230cf2",
+      "availability": "local",
+      "download_size_bytes": 6600000000,
+      "parameter": {
+        "raw": "e4b",
+        "total_billion": null,
+        "active_billion": 4.0
+      },
+      "quantization": "Q4_K_M",
+      "context_window": 128000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "source_updated_at": null,
+      "is_default": false
+    },
+    {
+      "ref": "medgemma2:e4b-q8_0",
+      "tag": "e4b-q8_0",
+      "digest": "9be0f835f727",
+      "availability": "local",
+      "download_size_bytes": 9000000000,
+      "parameter": {
+        "raw": "e4b",
+        "total_billion": null,
+        "active_billion": 4.0
+      },
+      "quantization": "Q8_0",
+      "context_window": 128000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "source_updated_at": null,
+      "is_default": false
+    },
+    {
+      "ref": "medgemma2:latest",
+      "tag": "latest",
+      "digest": "e1edb68ac54b",
+      "availability": "local",
+      "download_size_bytes": null,
+      "parameter": null,
+      "quantization": null,
+      "context_window": 128000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "source_updated_at": null,
+      "is_default": true
+    }
+  ]
+}
