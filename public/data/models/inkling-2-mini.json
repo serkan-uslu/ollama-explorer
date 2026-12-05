@@ -16,9 +16,9 @@
     "OpenClaw",
     "OpenCode"
   ],
-  "pulls": 287600,
-  "tag_count": 4,
-  "source_updated_at": "2026-11-28T00:05:00Z",
+  "pulls": 313600,
+  "tag_count": 5,
+  "source_updated_at": "2026-12-04T22:58:00Z",
   "parameter_sizes": [
     "26b-a5b"
   ],
@@ -40,7 +40,7 @@
     "IQ4_NL",
     "NVFP4"
   ],
-  "local_variant_count": 4,
+  "local_variant_count": 5,
   "cloud_variant_count": 0,
   "default_variant": {
     "ref": "inkling-2-mini:latest",
@@ -94,6 +94,26 @@
         "active_billion": 5.0
       },
       "quantization": null,
+      "context_window": 1000000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "source_updated_at": null,
+      "is_default": false
+    },
+    {
+      "ref": "inkling-2-mini:26b-a5b-dflash2-nvfp4",
+      "tag": "26b-a5b-dflash2-nvfp4",
+      "digest": "a258bde04357",
+      "availability": "local",
+      "download_size_bytes": 20000000000,
+      "parameter": {
+        "raw": "26b-a5b",
+        "total_billion": 26.0,
+        "active_billion": 5.0
+      },
+      "quantization": "NVFP4",
       "context_window": 1000000,
       "input_modalities": [
         "text",
