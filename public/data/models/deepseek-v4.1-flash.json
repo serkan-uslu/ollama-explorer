@@ -4,7 +4,7 @@
   "description": "Designed for greater capability, faster inference, higher throughput, and scaling to larger models.",
   "source_url": "https://ollama.com/library/deepseek-v4.1-flash",
   "status": "active",
-  "availability": "cloud",
+  "availability": "both",
   "capabilities": [
     "thinking",
     "tools",
@@ -16,12 +16,14 @@
     "OpenClaw",
     "OpenCode"
   ],
-  "pulls": 338200,
-  "tag_count": 2,
-  "source_updated_at": "2026-10-17T10:00:00Z",
-  "parameter_sizes": [],
-  "min_download_size_bytes": null,
-  "max_download_size_bytes": null,
+  "pulls": 340700,
+  "tag_count": 4,
+  "source_updated_at": "2026-12-11T15:37:00Z",
+  "parameter_sizes": [
+    "763b-a16b"
+  ],
+  "min_download_size_bytes": 511000000000,
+  "max_download_size_bytes": 511000000000,
   "max_context_window": 1000000,
   "categories": [
     "chat",
@@ -34,15 +36,17 @@
     "image",
     "text"
   ],
-  "quantizations": [],
-  "local_variant_count": 0,
+  "quantizations": [
+    "MXFP8"
+  ],
+  "local_variant_count": 2,
   "cloud_variant_count": 2,
   "default_variant": {
-    "ref": "deepseek-v4.1-flash:cloud",
-    "tag": "cloud",
-    "digest": "567966df89fe",
-    "availability": "cloud",
-    "download_size_bytes": null,
+    "ref": "deepseek-v4.1-flash:latest",
+    "tag": "latest",
+    "digest": "e87cc371fe0b",
+    "availability": "local",
+    "download_size_bytes": 511000000000,
     "parameter": null,
     "quantization": null,
     "context_window": 1000000,
@@ -53,10 +57,29 @@
     "source_updated_at": null,
     "is_default": true
   },
-  "smallest_local_variant": null,
+  "smallest_local_variant": {
+    "ref": "deepseek-v4.1-flash:763b-a16b-1017-mxfp8",
+    "tag": "763b-a16b-1017-mxfp8",
+    "digest": "e87cc371fe0b",
+    "availability": "local",
+    "download_size_bytes": 511000000000,
+    "parameter": {
+      "raw": "763b-a16b",
+      "total_billion": 763.0,
+      "active_billion": 16.0
+    },
+    "quantization": "MXFP8",
+    "context_window": 1000000,
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "source_updated_at": null,
+    "is_default": false
+  },
   "cloud_variant": {
-    "ref": "deepseek-v4.1-flash:cloud",
-    "tag": "cloud",
+    "ref": "deepseek-v4.1-flash:1017-cloud",
+    "tag": "1017-cloud",
     "digest": "567966df89fe",
     "availability": "cloud",
     "download_size_bytes": null,
@@ -68,7 +91,7 @@
       "image"
     ],
     "source_updated_at": null,
-    "is_default": true
+    "is_default": false
   },
   "family": null,
   "license": null,
@@ -90,11 +113,47 @@
       "is_default": false
     },
     {
+      "ref": "deepseek-v4.1-flash:763b-a16b-1017-mxfp8",
+      "tag": "763b-a16b-1017-mxfp8",
+      "digest": "e87cc371fe0b",
+      "availability": "local",
+      "download_size_bytes": 511000000000,
+      "parameter": {
+        "raw": "763b-a16b",
+        "total_billion": 763.0,
+        "active_billion": 16.0
+      },
+      "quantization": "MXFP8",
+      "context_window": 1000000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "source_updated_at": null,
+      "is_default": false
+    },
+    {
       "ref": "deepseek-v4.1-flash:cloud",
       "tag": "cloud",
       "digest": "567966df89fe",
       "availability": "cloud",
       "download_size_bytes": null,
+      "parameter": null,
+      "quantization": null,
+      "context_window": 1000000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "source_updated_at": null,
+      "is_default": false
+    },
+    {
+      "ref": "deepseek-v4.1-flash:latest",
+      "tag": "latest",
+      "digest": "e87cc371fe0b",
+      "availability": "local",
+      "download_size_bytes": 511000000000,
       "parameter": null,
       "quantization": null,
       "context_window": 1000000,
