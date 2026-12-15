@@ -16,9 +16,9 @@
     "OpenClaw",
     "OpenCode"
   ],
-  "pulls": 352200,
-  "tag_count": 4,
-  "source_updated_at": "2026-12-11T15:37:00Z",
+  "pulls": 368400,
+  "tag_count": 5,
+  "source_updated_at": "2026-12-14T22:02:00Z",
   "parameter_sizes": [
     "763b-a16b"
   ],
@@ -40,13 +40,13 @@
     "MXFP8"
   ],
   "local_variant_count": 2,
-  "cloud_variant_count": 2,
+  "cloud_variant_count": 3,
   "default_variant": {
-    "ref": "deepseek-v4.1-flash:latest",
-    "tag": "latest",
-    "digest": "e87cc371fe0b",
-    "availability": "local",
-    "download_size_bytes": 511000000000,
+    "ref": "deepseek-v4.1-flash:cloud",
+    "tag": "cloud",
+    "digest": "567966df89fe",
+    "availability": "cloud",
+    "download_size_bytes": null,
     "parameter": null,
     "quantization": null,
     "context_window": 1000000,
@@ -78,8 +78,8 @@
     "is_default": false
   },
   "cloud_variant": {
-    "ref": "deepseek-v4.1-flash:1017-cloud",
-    "tag": "1017-cloud",
+    "ref": "deepseek-v4.1-flash:cloud",
+    "tag": "cloud",
     "digest": "567966df89fe",
     "availability": "cloud",
     "download_size_bytes": null,
@@ -91,7 +91,7 @@
       "image"
     ],
     "source_updated_at": null,
-    "is_default": false
+    "is_default": true
   },
   "family": null,
   "license": null,
@@ -100,6 +100,22 @@
       "ref": "deepseek-v4.1-flash:1017-cloud",
       "tag": "1017-cloud",
       "digest": "567966df89fe",
+      "availability": "cloud",
+      "download_size_bytes": null,
+      "parameter": null,
+      "quantization": null,
+      "context_window": 1000000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "source_updated_at": null,
+      "is_default": false
+    },
+    {
+      "ref": "deepseek-v4.1-flash:1214-cloud",
+      "tag": "1214-cloud",
+      "digest": "9262fa88970e",
       "availability": "cloud",
       "download_size_bytes": null,
       "parameter": null,
@@ -133,13 +149,17 @@
       "is_default": false
     },
     {
-      "ref": "deepseek-v4.1-flash:cloud",
-      "tag": "cloud",
-      "digest": "567966df89fe",
-      "availability": "cloud",
-      "download_size_bytes": null,
-      "parameter": null,
-      "quantization": null,
+      "ref": "deepseek-v4.1-flash:763b-a16b-1214-mxfp8",
+      "tag": "763b-a16b-1214-mxfp8",
+      "digest": "4b44b876d437",
+      "availability": "local",
+      "download_size_bytes": 511000000000,
+      "parameter": {
+        "raw": "763b-a16b",
+        "total_billion": 763.0,
+        "active_billion": 16.0
+      },
+      "quantization": "MXFP8",
       "context_window": 1000000,
       "input_modalities": [
         "text",
@@ -149,11 +169,11 @@
       "is_default": false
     },
     {
-      "ref": "deepseek-v4.1-flash:latest",
-      "tag": "latest",
-      "digest": "e87cc371fe0b",
-      "availability": "local",
-      "download_size_bytes": 511000000000,
+      "ref": "deepseek-v4.1-flash:cloud",
+      "tag": "cloud",
+      "digest": "567966df89fe",
+      "availability": "cloud",
+      "download_size_bytes": null,
       "parameter": null,
       "quantization": null,
       "context_window": 1000000,

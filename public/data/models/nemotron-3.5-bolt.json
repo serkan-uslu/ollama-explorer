@@ -17,14 +17,15 @@
     "OpenClaw",
     "OpenCode"
   ],
-  "pulls": 132600,
-  "tag_count": 10,
-  "source_updated_at": "2026-10-23T21:18:00Z",
+  "pulls": 136900,
+  "tag_count": 17,
+  "source_updated_at": "2026-12-15T00:59:00Z",
   "parameter_sizes": [
+    "e2b",
     "e4b",
     "74b-a9b"
   ],
-  "min_download_size_bytes": 7200000000,
+  "min_download_size_bytes": 4000000000,
   "max_download_size_bytes": 25000000000,
   "max_context_window": 256000,
   "categories": [
@@ -47,7 +48,7 @@
     "Q4_K_M",
     "Q8_0"
   ],
-  "local_variant_count": 10,
+  "local_variant_count": 17,
   "cloud_variant_count": 0,
   "default_variant": {
     "ref": "nemotron-3.5-bolt:latest",
@@ -66,21 +67,20 @@
     "is_default": true
   },
   "smallest_local_variant": {
-    "ref": "nemotron-3.5-bolt:e4b-nvfp4",
-    "tag": "e4b-nvfp4",
-    "digest": "f1cd13dbf8c8",
+    "ref": "nemotron-3.5-bolt:e2b-nvfp4",
+    "tag": "e2b-nvfp4",
+    "digest": "d3b5f9ff923e",
     "availability": "local",
-    "download_size_bytes": 7200000000,
+    "download_size_bytes": 4000000000,
     "parameter": {
-      "raw": "e4b",
+      "raw": "e2b",
       "total_billion": null,
-      "active_billion": 4.0
+      "active_billion": 2.0
     },
     "quantization": "NVFP4",
-    "context_window": 64000,
+    "context_window": 128000,
     "input_modalities": [
-      "text",
-      "image"
+      "text"
     ],
     "source_updated_at": null,
     "is_default": false
@@ -125,6 +125,139 @@
       "input_modalities": [
         "text",
         "image"
+      ],
+      "source_updated_at": null,
+      "is_default": false
+    },
+    {
+      "ref": "nemotron-3.5-bolt:e2b",
+      "tag": "e2b",
+      "digest": "e5a87d73fe9d",
+      "availability": "local",
+      "download_size_bytes": null,
+      "parameter": {
+        "raw": "e2b",
+        "total_billion": null,
+        "active_billion": 2.0
+      },
+      "quantization": null,
+      "context_window": 128000,
+      "input_modalities": [
+        "text"
+      ],
+      "source_updated_at": null,
+      "is_default": false
+    },
+    {
+      "ref": "nemotron-3.5-bolt:e2b-gguf-bf16",
+      "tag": "e2b-gguf-bf16",
+      "digest": "b31cf7135135",
+      "availability": "local",
+      "download_size_bytes": 9300000000,
+      "parameter": {
+        "raw": "e2b",
+        "total_billion": null,
+        "active_billion": 2.0
+      },
+      "quantization": "BF16",
+      "context_window": 128000,
+      "input_modalities": [
+        "text"
+      ],
+      "source_updated_at": null,
+      "is_default": false
+    },
+    {
+      "ref": "nemotron-3.5-bolt:e2b-mlx-bf16",
+      "tag": "e2b-mlx-bf16",
+      "digest": "605e2a9a569e",
+      "availability": "local",
+      "download_size_bytes": 9300000000,
+      "parameter": {
+        "raw": "e2b",
+        "total_billion": null,
+        "active_billion": 2.0
+      },
+      "quantization": "BF16",
+      "context_window": 128000,
+      "input_modalities": [
+        "text"
+      ],
+      "source_updated_at": null,
+      "is_default": false
+    },
+    {
+      "ref": "nemotron-3.5-bolt:e2b-mxfp8",
+      "tag": "e2b-mxfp8",
+      "digest": "e95e9bc8f69d",
+      "availability": "local",
+      "download_size_bytes": 4800000000,
+      "parameter": {
+        "raw": "e2b",
+        "total_billion": null,
+        "active_billion": 2.0
+      },
+      "quantization": "MXFP8",
+      "context_window": 128000,
+      "input_modalities": [
+        "text"
+      ],
+      "source_updated_at": null,
+      "is_default": false
+    },
+    {
+      "ref": "nemotron-3.5-bolt:e2b-nvfp4",
+      "tag": "e2b-nvfp4",
+      "digest": "d3b5f9ff923e",
+      "availability": "local",
+      "download_size_bytes": 4000000000,
+      "parameter": {
+        "raw": "e2b",
+        "total_billion": null,
+        "active_billion": 2.0
+      },
+      "quantization": "NVFP4",
+      "context_window": 128000,
+      "input_modalities": [
+        "text"
+      ],
+      "source_updated_at": null,
+      "is_default": false
+    },
+    {
+      "ref": "nemotron-3.5-bolt:e2b-q4_K_M",
+      "tag": "e2b-q4_K_M",
+      "digest": "36e3bf0e2b70",
+      "availability": "local",
+      "download_size_bytes": 4100000000,
+      "parameter": {
+        "raw": "e2b",
+        "total_billion": null,
+        "active_billion": 2.0
+      },
+      "quantization": "Q4_K_M",
+      "context_window": 64000,
+      "input_modalities": [
+        "text"
+      ],
+      "source_updated_at": null,
+      "is_default": false
+    },
+    {
+      "ref": "nemotron-3.5-bolt:e2b-q8_0",
+      "tag": "e2b-q8_0",
+      "digest": "b36830b50f19",
+      "availability": "local",
+      "download_size_bytes": 5000000000,
+      "parameter": {
+        "raw": "e2b",
+        "total_billion": null,
+        "active_billion": 2.0
+      },
+      "quantization": "Q8_0",
+      "context_window": 128000,
+      "input_modalities": [
+        "text"
       ],
       "source_updated_at": null,
       "is_default": false
