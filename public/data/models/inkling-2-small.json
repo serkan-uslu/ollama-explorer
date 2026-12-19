@@ -4,7 +4,7 @@
   "description": "594B Mixture-of-Experts model (17B active) with image input and up to 1M tokens of context, built for agentic coding and knowledge work.",
   "source_url": "https://ollama.com/library/inkling-2-small",
   "status": "active",
-  "availability": "cloud",
+  "availability": "both",
   "capabilities": [
     "thinking",
     "tools",
@@ -16,12 +16,14 @@
     "OpenClaw",
     "OpenCode"
   ],
-  "pulls": 24600,
-  "tag_count": 1,
-  "source_updated_at": "2026-11-12T17:00:00Z",
-  "parameter_sizes": [],
-  "min_download_size_bytes": null,
-  "max_download_size_bytes": null,
+  "pulls": 25800,
+  "tag_count": 5,
+  "source_updated_at": "2026-12-19T00:26:00Z",
+  "parameter_sizes": [
+    "594b-a17b"
+  ],
+  "min_download_size_bytes": 394000000000,
+  "max_download_size_bytes": 397000000000,
   "max_context_window": 1000000,
   "categories": [
     "chat",
@@ -34,14 +36,16 @@
     "image",
     "text"
   ],
-  "quantizations": [],
-  "local_variant_count": 0,
+  "quantizations": [
+    "NVFP4"
+  ],
+  "local_variant_count": 4,
   "cloud_variant_count": 1,
   "default_variant": {
-    "ref": "inkling-2-small:cloud",
-    "tag": "cloud",
-    "digest": "7eaf7c8880a5",
-    "availability": "cloud",
+    "ref": "inkling-2-small:latest",
+    "tag": "latest",
+    "digest": "bdd041698a3c",
+    "availability": "local",
     "download_size_bytes": null,
     "parameter": null,
     "quantization": null,
@@ -53,7 +57,26 @@
     "source_updated_at": null,
     "is_default": true
   },
-  "smallest_local_variant": null,
+  "smallest_local_variant": {
+    "ref": "inkling-2-small:594b-a17b-nvfp4",
+    "tag": "594b-a17b-nvfp4",
+    "digest": "a669868085c1",
+    "availability": "local",
+    "download_size_bytes": 394000000000,
+    "parameter": {
+      "raw": "594b-a17b",
+      "total_billion": 594.0,
+      "active_billion": 17.0
+    },
+    "quantization": "NVFP4",
+    "context_window": 1000000,
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "source_updated_at": null,
+    "is_default": false
+  },
   "cloud_variant": {
     "ref": "inkling-2-small:cloud",
     "tag": "cloud",
@@ -68,16 +91,92 @@
       "image"
     ],
     "source_updated_at": null,
-    "is_default": true
+    "is_default": false
   },
   "family": null,
   "license": null,
   "variants": [
     {
+      "ref": "inkling-2-small:594b-a17b",
+      "tag": "594b-a17b",
+      "digest": "bdd041698a3c",
+      "availability": "local",
+      "download_size_bytes": null,
+      "parameter": {
+        "raw": "594b-a17b",
+        "total_billion": 594.0,
+        "active_billion": 17.0
+      },
+      "quantization": null,
+      "context_window": 1000000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "source_updated_at": null,
+      "is_default": false
+    },
+    {
+      "ref": "inkling-2-small:594b-a17b-gguf-nvfp4",
+      "tag": "594b-a17b-gguf-nvfp4",
+      "digest": "19f7c01c67a1",
+      "availability": "local",
+      "download_size_bytes": 397000000000,
+      "parameter": {
+        "raw": "594b-a17b",
+        "total_billion": 594.0,
+        "active_billion": 17.0
+      },
+      "quantization": "NVFP4",
+      "context_window": 1000000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "source_updated_at": null,
+      "is_default": false
+    },
+    {
+      "ref": "inkling-2-small:594b-a17b-nvfp4",
+      "tag": "594b-a17b-nvfp4",
+      "digest": "a669868085c1",
+      "availability": "local",
+      "download_size_bytes": 394000000000,
+      "parameter": {
+        "raw": "594b-a17b",
+        "total_billion": 594.0,
+        "active_billion": 17.0
+      },
+      "quantization": "NVFP4",
+      "context_window": 1000000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "source_updated_at": null,
+      "is_default": false
+    },
+    {
       "ref": "inkling-2-small:cloud",
       "tag": "cloud",
       "digest": "7eaf7c8880a5",
       "availability": "cloud",
+      "download_size_bytes": null,
+      "parameter": null,
+      "quantization": null,
+      "context_window": 1000000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "source_updated_at": null,
+      "is_default": false
+    },
+    {
+      "ref": "inkling-2-small:latest",
+      "tag": "latest",
+      "digest": "bdd041698a3c",
+      "availability": "local",
       "download_size_bytes": null,
       "parameter": null,
       "quantization": null,
