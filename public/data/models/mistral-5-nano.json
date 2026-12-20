@@ -1,0 +1,211 @@
+{
+  "slug": "mistral-5-nano",
+  "name": "mistral-5-nano",
+  "description": "Mistral's 95B open-weight model with 6.7B active parameters, a 1M-token context and text and image input.",
+  "source_url": "https://ollama.com/library/mistral-5-nano",
+  "status": "active",
+  "availability": "local",
+  "capabilities": [
+    "thinking",
+    "tools"
+  ],
+  "applications": [
+    "Claude Code",
+    "Hermes Agent",
+    "OpenClaw",
+    "OpenCode"
+  ],
+  "pulls": 2789,
+  "tag_count": 7,
+  "source_updated_at": "2026-12-19T00:33:00Z",
+  "parameter_sizes": [
+    "95b-a7b"
+  ],
+  "min_download_size_bytes": 53000000000,
+  "max_download_size_bytes": 60000000000,
+  "max_context_window": 1000000,
+  "categories": [
+    "chat",
+    "coding",
+    "tools",
+    "reasoning"
+  ],
+  "input_modalities": [
+    "text"
+  ],
+  "quantizations": [
+    "BF16",
+    "NVFP4",
+    "Q4_K_M"
+  ],
+  "local_variant_count": 7,
+  "cloud_variant_count": 0,
+  "default_variant": {
+    "ref": "mistral-5-nano:latest",
+    "tag": "latest",
+    "digest": "7d7ca8fe1062",
+    "availability": "local",
+    "download_size_bytes": null,
+    "parameter": null,
+    "quantization": null,
+    "context_window": 1000000,
+    "input_modalities": [
+      "text"
+    ],
+    "source_updated_at": null,
+    "is_default": true
+  },
+  "smallest_local_variant": {
+    "ref": "mistral-5-nano:95b-a7b-q4_K_M",
+    "tag": "95b-a7b-q4_K_M",
+    "digest": "2b1be44154eb",
+    "availability": "local",
+    "download_size_bytes": 53000000000,
+    "parameter": {
+      "raw": "95b-a7b",
+      "total_billion": 95.0,
+      "active_billion": 7.0
+    },
+    "quantization": "Q4_K_M",
+    "context_window": 1000000,
+    "input_modalities": [
+      "text"
+    ],
+    "source_updated_at": null,
+    "is_default": false
+  },
+  "cloud_variant": null,
+  "family": null,
+  "license": null,
+  "variants": [
+    {
+      "ref": "mistral-5-nano:95b-a7b",
+      "tag": "95b-a7b",
+      "digest": "7d7ca8fe1062",
+      "availability": "local",
+      "download_size_bytes": null,
+      "parameter": {
+        "raw": "95b-a7b",
+        "total_billion": 95.0,
+        "active_billion": 7.0
+      },
+      "quantization": null,
+      "context_window": 1000000,
+      "input_modalities": [
+        "text"
+      ],
+      "source_updated_at": null,
+      "is_default": false
+    },
+    {
+      "ref": "mistral-5-nano:95b-a7b-bf16",
+      "tag": "95b-a7b-bf16",
+      "digest": "82e2f2944911",
+      "availability": "local",
+      "download_size_bytes": null,
+      "parameter": {
+        "raw": "95b-a7b",
+        "total_billion": 95.0,
+        "active_billion": 7.0
+      },
+      "quantization": "BF16",
+      "context_window": 1000000,
+      "input_modalities": [
+        "text"
+      ],
+      "source_updated_at": null,
+      "is_default": false
+    },
+    {
+      "ref": "mistral-5-nano:95b-a7b-gguf-bf16",
+      "tag": "95b-a7b-gguf-bf16",
+      "digest": "dc8489df6123",
+      "availability": "local",
+      "download_size_bytes": 60000000000,
+      "parameter": {
+        "raw": "95b-a7b",
+        "total_billion": 95.0,
+        "active_billion": 7.0
+      },
+      "quantization": "BF16",
+      "context_window": 1000000,
+      "input_modalities": [
+        "text"
+      ],
+      "source_updated_at": null,
+      "is_default": false
+    },
+    {
+      "ref": "mistral-5-nano:95b-a7b-mlx-bf16",
+      "tag": "95b-a7b-mlx-bf16",
+      "digest": "37c66b6a2572",
+      "availability": "local",
+      "download_size_bytes": 59000000000,
+      "parameter": {
+        "raw": "95b-a7b",
+        "total_billion": 95.0,
+        "active_billion": 7.0
+      },
+      "quantization": "BF16",
+      "context_window": 1000000,
+      "input_modalities": [
+        "text"
+      ],
+      "source_updated_at": null,
+      "is_default": false
+    },
+    {
+      "ref": "mistral-5-nano:95b-a7b-nvfp4",
+      "tag": "95b-a7b-nvfp4",
+      "digest": "910060b49636",
+      "availability": "local",
+      "download_size_bytes": 54000000000,
+      "parameter": {
+        "raw": "95b-a7b",
+        "total_billion": 95.0,
+        "active_billion": 7.0
+      },
+      "quantization": "NVFP4",
+      "context_window": 1000000,
+      "input_modalities": [
+        "text"
+      ],
+      "source_updated_at": null,
+      "is_default": false
+    },
+    {
+      "ref": "mistral-5-nano:95b-a7b-q4_K_M",
+      "tag": "95b-a7b-q4_K_M",
+      "digest": "2b1be44154eb",
+      "availability": "local",
+      "download_size_bytes": 53000000000,
+      "parameter": {
+        "raw": "95b-a7b",
+        "total_billion": 95.0,
+        "active_billion": 7.0
+      },
+      "quantization": "Q4_K_M",
+      "context_window": 1000000,
+      "input_modalities": [
+        "text"
+      ],
+      "source_updated_at": null,
+      "is_default": false
+    },
+    {
+      "ref": "mistral-5-nano:latest",
+      "tag": "latest",
+      "digest": "7d7ca8fe1062",
+      "availability": "local",
+      "download_size_bytes": null,
+      "parameter": null,
+      "quantization": null,
+      "context_window": 1000000,
+      "input_modalities": [
+        "text"
+      ],
+      "source_updated_at": null,
+      "is_default": true
+    }
+  ]
+}
