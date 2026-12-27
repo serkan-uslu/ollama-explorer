@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T10:09:56Z",
+  "generated_at": "2026-12-27T10:32:25Z",
   "source": {
     "name": "ollama",
     "url": "https://ollama.com/library?sort=popular",
@@ -23,7 +23,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 122100000,
+      "pulls": 122200000,
       "tag_count": 93,
       "source_updated_at": "2024-11-30T22:34:00Z",
       "parameter_sizes": [
@@ -110,7 +110,7 @@
         "embedding"
       ],
       "applications": [],
-      "pulls": 101800000,
+      "pulls": 101900000,
       "tag_count": 3,
       "source_updated_at": "2024-02-21T17:26:00Z",
       "parameter_sizes": [
@@ -256,7 +256,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 90400000,
+      "pulls": 90500000,
       "tag_count": 63,
       "source_updated_at": "2024-09-25T21:09:00Z",
       "parameter_sizes": [
@@ -347,7 +347,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 53300000,
+      "pulls": 53500000,
       "tag_count": 133,
       "source_updated_at": "2024-09-19T16:42:00Z",
       "parameter_sizes": [
@@ -444,7 +444,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 49300000,
+      "pulls": 49400000,
       "tag_count": 58,
       "source_updated_at": "2025-10-10T20:18:00Z",
       "parameter_sizes": [
@@ -787,7 +787,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 32299999,
+      "pulls": 32400000,
       "tag_count": 51,
       "source_updated_at": "2026-10-12T22:18:00Z",
       "parameter_sizes": [
@@ -899,7 +899,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 31700000,
+      "pulls": 31900000,
       "tag_count": 72,
       "source_updated_at": "2026-10-13T17:35:00Z",
       "parameter_sizes": [
@@ -2047,7 +2047,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 8500000,
+      "pulls": 8600000,
       "tag_count": 57,
       "source_updated_at": "2026-10-20T03:50:00Z",
       "parameter_sizes": [
@@ -2139,7 +2139,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 8500000,
+      "pulls": 8600000,
       "tag_count": 35,
       "source_updated_at": "2026-10-30T01:31:00Z",
       "parameter_sizes": [
@@ -2373,7 +2373,7 @@
         "vision"
       ],
       "applications": [],
-      "pulls": 7300000,
+      "pulls": 7400000,
       "tag_count": 17,
       "source_updated_at": "2025-05-22T21:01:00Z",
       "parameter_sizes": [
@@ -3189,6 +3189,62 @@
       "license": null
     },
     {
+      "slug": "all-minilm",
+      "name": "all-minilm",
+      "description": "Embedding models on very large sentence level datasets.",
+      "source_url": "https://ollama.com/library/all-minilm",
+      "status": "active",
+      "availability": "local",
+      "capabilities": [
+        "embedding"
+      ],
+      "applications": [],
+      "pulls": 4300000,
+      "tag_count": 10,
+      "source_updated_at": "2024-05-06T23:38:00Z",
+      "parameter_sizes": [
+        "22m",
+        "33m"
+      ],
+      "min_download_size_bytes": 46000000,
+      "max_download_size_bytes": 67000000,
+      "max_context_window": 512,
+      "categories": [
+        "embedding"
+      ],
+      "input_modalities": [
+        "text"
+      ],
+      "quantizations": [
+        "FP16"
+      ],
+      "local_variant_count": 10,
+      "cloud_variant_count": 0,
+      "default_variant": null,
+      "smallest_local_variant": {
+        "ref": "all-minilm:22m",
+        "tag": "22m",
+        "digest": "1b226e2802db",
+        "availability": "local",
+        "download_size_bytes": 46000000,
+        "parameter": {
+          "raw": "22m",
+          "total_billion": 0.022,
+          "active_billion": null
+        },
+        "quantization": null,
+        "context_window": 512,
+        "input_modalities": [
+          "text"
+        ],
+        "source_updated_at": null,
+        "is_default": false
+      },
+      "cloud_variant": null,
+      "family": null,
+      "license": null
+    },
+    {
       "slug": "dolphin3",
       "name": "dolphin3",
       "description": "Dolphin 3.0 Llama 3.1 8B 🐬 is the next generation of the Dolphin series of instruct-tuned models designed to be the ultimate general purpose local model, enabling coding, math, agentic, function calling, and general use cases.",
@@ -3247,62 +3303,6 @@
         },
         "quantization": null,
         "context_window": 128000,
-        "input_modalities": [
-          "text"
-        ],
-        "source_updated_at": null,
-        "is_default": false
-      },
-      "cloud_variant": null,
-      "family": null,
-      "license": null
-    },
-    {
-      "slug": "all-minilm",
-      "name": "all-minilm",
-      "description": "Embedding models on very large sentence level datasets.",
-      "source_url": "https://ollama.com/library/all-minilm",
-      "status": "active",
-      "availability": "local",
-      "capabilities": [
-        "embedding"
-      ],
-      "applications": [],
-      "pulls": 4200000,
-      "tag_count": 10,
-      "source_updated_at": "2024-05-06T23:38:00Z",
-      "parameter_sizes": [
-        "22m",
-        "33m"
-      ],
-      "min_download_size_bytes": 46000000,
-      "max_download_size_bytes": 67000000,
-      "max_context_window": 512,
-      "categories": [
-        "embedding"
-      ],
-      "input_modalities": [
-        "text"
-      ],
-      "quantizations": [
-        "FP16"
-      ],
-      "local_variant_count": 10,
-      "cloud_variant_count": 0,
-      "default_variant": null,
-      "smallest_local_variant": {
-        "ref": "all-minilm:22m",
-        "tag": "22m",
-        "digest": "1b226e2802db",
-        "availability": "local",
-        "download_size_bytes": 46000000,
-        "parameter": {
-          "raw": "22m",
-          "total_billion": 0.022,
-          "active_billion": null
-        },
-        "quantization": null,
-        "context_window": 512,
         "input_modalities": [
           "text"
         ],
@@ -3461,7 +3461,7 @@
       "availability": "local",
       "capabilities": [],
       "applications": [],
-      "pulls": 3500000,
+      "pulls": 3600000,
       "tag_count": 64,
       "source_updated_at": "2024-09-06T03:33:00Z",
       "parameter_sizes": [
@@ -3543,7 +3543,7 @@
       "availability": "local",
       "capabilities": [],
       "applications": [],
-      "pulls": 3400000,
+      "pulls": 3500000,
       "tag_count": 85,
       "source_updated_at": "2024-07-18T17:38:00Z",
       "parameter_sizes": [
@@ -5088,6 +5088,77 @@
       "license": null
     },
     {
+      "slug": "qwen3-coder-next",
+      "name": "qwen3-coder-next",
+      "description": "Qwen3-Coder-Next is a coding-focused language model from Alibaba's Qwen team, optimized for agentic coding workflows and local development.",
+      "source_url": "https://ollama.com/library/qwen3-coder-next",
+      "status": "active",
+      "availability": "local",
+      "capabilities": [
+        "tools"
+      ],
+      "applications": [
+        "Claude Code",
+        "Hermes Agent",
+        "OpenClaw",
+        "OpenCode"
+      ],
+      "pulls": 2400000,
+      "tag_count": 3,
+      "source_updated_at": "2026-02-04T07:46:00Z",
+      "parameter_sizes": [],
+      "min_download_size_bytes": 52000000000,
+      "max_download_size_bytes": 85000000000,
+      "max_context_window": 256000,
+      "categories": [
+        "chat",
+        "coding",
+        "tools"
+      ],
+      "input_modalities": [
+        "text"
+      ],
+      "quantizations": [
+        "Q4_K_M",
+        "Q8_0"
+      ],
+      "local_variant_count": 3,
+      "cloud_variant_count": 0,
+      "default_variant": {
+        "ref": "qwen3-coder-next:latest",
+        "tag": "latest",
+        "digest": "ca06e9e4087c",
+        "availability": "local",
+        "download_size_bytes": 52000000000,
+        "parameter": null,
+        "quantization": null,
+        "context_window": 256000,
+        "input_modalities": [
+          "text"
+        ],
+        "source_updated_at": null,
+        "is_default": true
+      },
+      "smallest_local_variant": {
+        "ref": "qwen3-coder-next:latest",
+        "tag": "latest",
+        "digest": "ca06e9e4087c",
+        "availability": "local",
+        "download_size_bytes": 52000000000,
+        "parameter": null,
+        "quantization": null,
+        "context_window": 256000,
+        "input_modalities": [
+          "text"
+        ],
+        "source_updated_at": null,
+        "is_default": true
+      },
+      "cloud_variant": null,
+      "family": null,
+      "license": null
+    },
+    {
       "slug": "dolphin-llama3",
       "name": "dolphin-llama3",
       "description": "Dolphin 2.9 is a new model with 8B and 70B sizes by Eric Hartford based on Llama 3 that has a variety of instruction, conversational, and coding skills.",
@@ -5244,14 +5315,16 @@
       "license": null
     },
     {
-      "slug": "qwen3-coder-next",
-      "name": "qwen3-coder-next",
-      "description": "Qwen3-Coder-Next is a coding-focused language model from Alibaba's Qwen team, optimized for agentic coding workflows and local development.",
-      "source_url": "https://ollama.com/library/qwen3-coder-next",
+      "slug": "qwen4",
+      "name": "qwen4",
+      "description": "Qwen 4 is Alibaba's newest open model, is fast and efficient, built for long, multi-step work like coding, agents and everyday knowledge tasks.",
+      "source_url": "https://ollama.com/library/qwen4",
       "status": "active",
       "availability": "local",
       "capabilities": [
-        "tools"
+        "thinking",
+        "tools",
+        "vision"
       ],
       "applications": [
         "Claude Code",
@@ -5260,55 +5333,67 @@
         "OpenCode"
       ],
       "pulls": 2300000,
-      "tag_count": 3,
-      "source_updated_at": "2026-02-04T07:46:00Z",
-      "parameter_sizes": [],
-      "min_download_size_bytes": 52000000000,
-      "max_download_size_bytes": 85000000000,
-      "max_context_window": 256000,
+      "tag_count": 8,
+      "source_updated_at": "2026-12-15T19:13:00Z",
+      "parameter_sizes": [
+        "35b-a3b"
+      ],
+      "min_download_size_bytes": 36000000000,
+      "max_download_size_bytes": 114000000000,
+      "max_context_window": 1000000,
       "categories": [
         "chat",
         "coding",
-        "tools"
+        "vision",
+        "tools",
+        "reasoning"
       ],
       "input_modalities": [
+        "image",
         "text"
       ],
       "quantizations": [
-        "Q4_K_M",
-        "Q8_0"
+        "BF16",
+        "NVFP4",
+        "Q4_K_M"
       ],
-      "local_variant_count": 3,
+      "local_variant_count": 8,
       "cloud_variant_count": 0,
       "default_variant": {
-        "ref": "qwen3-coder-next:latest",
+        "ref": "qwen4:latest",
         "tag": "latest",
-        "digest": "ca06e9e4087c",
+        "digest": "38658790d3d7",
         "availability": "local",
-        "download_size_bytes": 52000000000,
+        "download_size_bytes": 37000000000,
         "parameter": null,
         "quantization": null,
-        "context_window": 256000,
+        "context_window": 1000000,
         "input_modalities": [
-          "text"
+          "text",
+          "image"
         ],
         "source_updated_at": null,
         "is_default": true
       },
       "smallest_local_variant": {
-        "ref": "qwen3-coder-next:latest",
-        "tag": "latest",
-        "digest": "ca06e9e4087c",
+        "ref": "qwen4:35b-a3b-nvfp4",
+        "tag": "35b-a3b-nvfp4",
+        "digest": "3586b16b4539",
         "availability": "local",
-        "download_size_bytes": 52000000000,
-        "parameter": null,
-        "quantization": null,
-        "context_window": 256000,
+        "download_size_bytes": 36000000000,
+        "parameter": {
+          "raw": "35b-a3b",
+          "total_billion": 35.0,
+          "active_billion": 3.0
+        },
+        "quantization": "NVFP4",
+        "context_window": 1000000,
         "input_modalities": [
-          "text"
+          "text",
+          "image"
         ],
         "source_updated_at": null,
-        "is_default": true
+        "is_default": false
       },
       "cloud_variant": null,
       "family": null,
@@ -5550,91 +5635,6 @@
         "context_window": 128000,
         "input_modalities": [
           "text"
-        ],
-        "source_updated_at": null,
-        "is_default": false
-      },
-      "cloud_variant": null,
-      "family": null,
-      "license": null
-    },
-    {
-      "slug": "qwen4",
-      "name": "qwen4",
-      "description": "Qwen 4 is Alibaba's newest open model, is fast and efficient, built for long, multi-step work like coding, agents and everyday knowledge tasks.",
-      "source_url": "https://ollama.com/library/qwen4",
-      "status": "active",
-      "availability": "local",
-      "capabilities": [
-        "thinking",
-        "tools",
-        "vision"
-      ],
-      "applications": [
-        "Claude Code",
-        "Hermes Agent",
-        "OpenClaw",
-        "OpenCode"
-      ],
-      "pulls": 2200000,
-      "tag_count": 8,
-      "source_updated_at": "2026-12-15T19:13:00Z",
-      "parameter_sizes": [
-        "35b-a3b"
-      ],
-      "min_download_size_bytes": 36000000000,
-      "max_download_size_bytes": 114000000000,
-      "max_context_window": 1000000,
-      "categories": [
-        "chat",
-        "coding",
-        "vision",
-        "tools",
-        "reasoning"
-      ],
-      "input_modalities": [
-        "image",
-        "text"
-      ],
-      "quantizations": [
-        "BF16",
-        "NVFP4",
-        "Q4_K_M"
-      ],
-      "local_variant_count": 8,
-      "cloud_variant_count": 0,
-      "default_variant": {
-        "ref": "qwen4:latest",
-        "tag": "latest",
-        "digest": "38658790d3d7",
-        "availability": "local",
-        "download_size_bytes": 37000000000,
-        "parameter": null,
-        "quantization": null,
-        "context_window": 1000000,
-        "input_modalities": [
-          "text",
-          "image"
-        ],
-        "source_updated_at": null,
-        "is_default": true
-      },
-      "smallest_local_variant": {
-        "ref": "qwen4:35b-a3b-nvfp4",
-        "tag": "35b-a3b-nvfp4",
-        "digest": "3586b16b4539",
-        "availability": "local",
-        "download_size_bytes": 36000000000,
-        "parameter": {
-          "raw": "35b-a3b",
-          "total_billion": 35.0,
-          "active_billion": 3.0
-        },
-        "quantization": "NVFP4",
-        "context_window": 1000000,
-        "input_modalities": [
-          "text",
-          "image"
         ],
         "source_updated_at": null,
         "is_default": false
@@ -9190,6 +9190,91 @@
       "license": null
     },
     {
+      "slug": "nemotron-3-nano",
+      "name": "nemotron-3-nano",
+      "description": "Nemotron-3-Nano is a new Standard for Efficient, Open, and Intelligent Agentic Models, now updated with a 4B parameter count model.",
+      "source_url": "https://ollama.com/library/nemotron-3-nano",
+      "status": "active",
+      "availability": "local",
+      "capabilities": [
+        "thinking",
+        "tools"
+      ],
+      "applications": [
+        "Claude Code",
+        "Hermes Agent",
+        "OpenClaw",
+        "OpenCode"
+      ],
+      "pulls": 1200000,
+      "tag_count": 19,
+      "source_updated_at": "2026-10-17T20:28:00Z",
+      "parameter_sizes": [
+        "4b",
+        "30b",
+        "30b-a3b"
+      ],
+      "min_download_size_bytes": 2800000000,
+      "max_download_size_bytes": 63000000000,
+      "max_context_window": 1000000,
+      "categories": [
+        "chat",
+        "coding",
+        "tools",
+        "reasoning"
+      ],
+      "input_modalities": [
+        "text"
+      ],
+      "quantizations": [
+        "BF16",
+        "FP16",
+        "MXFP8",
+        "NVFP4",
+        "Q4_K_M",
+        "Q8_0"
+      ],
+      "local_variant_count": 19,
+      "cloud_variant_count": 0,
+      "default_variant": {
+        "ref": "nemotron-3-nano:latest",
+        "tag": "latest",
+        "digest": "373f79c3ce94",
+        "availability": "local",
+        "download_size_bytes": null,
+        "parameter": null,
+        "quantization": null,
+        "context_window": 1000000,
+        "input_modalities": [
+          "text"
+        ],
+        "source_updated_at": null,
+        "is_default": true
+      },
+      "smallest_local_variant": {
+        "ref": "nemotron-3-nano:4b-q4_K_M",
+        "tag": "4b-q4_K_M",
+        "digest": "6cc467f05439",
+        "availability": "local",
+        "download_size_bytes": 2800000000,
+        "parameter": {
+          "raw": "4b",
+          "total_billion": 4.0,
+          "active_billion": null
+        },
+        "quantization": "Q4_K_M",
+        "context_window": 256000,
+        "input_modalities": [
+          "text"
+        ],
+        "source_updated_at": null,
+        "is_default": false
+      },
+      "cloud_variant": null,
+      "family": null,
+      "license": null
+    },
+    {
       "slug": "nous-hermes2",
       "name": "nous-hermes2",
       "description": "The powerful family of models by Nous Research that excels at scientific discussion and coding tasks.",
@@ -10446,91 +10531,6 @@
       "license": null
     },
     {
-      "slug": "nemotron-3-nano",
-      "name": "nemotron-3-nano",
-      "description": "Nemotron-3-Nano is a new Standard for Efficient, Open, and Intelligent Agentic Models, now updated with a 4B parameter count model.",
-      "source_url": "https://ollama.com/library/nemotron-3-nano",
-      "status": "active",
-      "availability": "local",
-      "capabilities": [
-        "thinking",
-        "tools"
-      ],
-      "applications": [
-        "Claude Code",
-        "Hermes Agent",
-        "OpenClaw",
-        "OpenCode"
-      ],
-      "pulls": 1100000,
-      "tag_count": 19,
-      "source_updated_at": "2026-10-17T20:28:00Z",
-      "parameter_sizes": [
-        "4b",
-        "30b",
-        "30b-a3b"
-      ],
-      "min_download_size_bytes": 2800000000,
-      "max_download_size_bytes": 63000000000,
-      "max_context_window": 1000000,
-      "categories": [
-        "chat",
-        "coding",
-        "tools",
-        "reasoning"
-      ],
-      "input_modalities": [
-        "text"
-      ],
-      "quantizations": [
-        "BF16",
-        "FP16",
-        "MXFP8",
-        "NVFP4",
-        "Q4_K_M",
-        "Q8_0"
-      ],
-      "local_variant_count": 19,
-      "cloud_variant_count": 0,
-      "default_variant": {
-        "ref": "nemotron-3-nano:latest",
-        "tag": "latest",
-        "digest": "373f79c3ce94",
-        "availability": "local",
-        "download_size_bytes": null,
-        "parameter": null,
-        "quantization": null,
-        "context_window": 1000000,
-        "input_modalities": [
-          "text"
-        ],
-        "source_updated_at": null,
-        "is_default": true
-      },
-      "smallest_local_variant": {
-        "ref": "nemotron-3-nano:4b-q4_K_M",
-        "tag": "4b-q4_K_M",
-        "digest": "6cc467f05439",
-        "availability": "local",
-        "download_size_bytes": 2800000000,
-        "parameter": {
-          "raw": "4b",
-          "total_billion": 4.0,
-          "active_billion": null
-        },
-        "quantization": "Q4_K_M",
-        "context_window": 256000,
-        "input_modalities": [
-          "text"
-        ],
-        "source_updated_at": null,
-        "is_default": false
-      },
-      "cloud_variant": null,
-      "family": null,
-      "license": null
-    },
-    {
       "slug": "nemotron-3.5-lightning",
       "name": "nemotron-3.5-lightning",
       "description": "NVIDIA Nemotron 3.5 Lightning is an open 30B mixture-of-experts (MoE) model with 3B active parameters built for always-on agents.",
@@ -11764,7 +11764,7 @@
         "embedding"
       ],
       "applications": [],
-      "pulls": 998300,
+      "pulls": 999300,
       "tag_count": 3,
       "source_updated_at": "2024-08-07T00:05:00Z",
       "parameter_sizes": [
@@ -11817,7 +11817,7 @@
       "availability": "local",
       "capabilities": [],
       "applications": [],
-      "pulls": 995400,
+      "pulls": 996800,
       "tag_count": 33,
       "source_updated_at": "2024-01-09T03:30:00Z",
       "parameter_sizes": [
@@ -11898,7 +11898,7 @@
       "availability": "local",
       "capabilities": [],
       "applications": [],
-      "pulls": 976300,
+      "pulls": 977100,
       "tag_count": 33,
       "source_updated_at": "2023-11-04T04:20:00Z",
       "parameter_sizes": [
@@ -11981,7 +11981,7 @@
         "vision"
       ],
       "applications": [],
-      "pulls": 973400,
+      "pulls": 974700,
       "tag_count": 17,
       "source_updated_at": "2023-12-13T19:04:00Z",
       "parameter_sizes": [
@@ -12066,7 +12066,7 @@
       "availability": "local",
       "capabilities": [],
       "applications": [],
-      "pulls": 970300,
+      "pulls": 971200,
       "tag_count": 32,
       "source_updated_at": "2024-01-17T19:53:00Z",
       "parameter_sizes": [
@@ -12155,7 +12155,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 916800,
+      "pulls": 927700,
       "tag_count": 9,
       "source_updated_at": "2026-06-27T20:45:00Z",
       "parameter_sizes": [
@@ -12235,7 +12235,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 879300,
+      "pulls": 880300,
       "tag_count": 21,
       "source_updated_at": "2024-08-31T07:16:00Z",
       "parameter_sizes": [
@@ -12318,7 +12318,7 @@
       "availability": "local",
       "capabilities": [],
       "applications": [],
-      "pulls": 824800,
+      "pulls": 825700,
       "tag_count": 13,
       "source_updated_at": "2025-03-19T17:04:00Z",
       "parameter_sizes": [
@@ -12399,7 +12399,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 819300,
+      "pulls": 821000,
       "tag_count": 9,
       "source_updated_at": "2026-10-18T21:14:00Z",
       "parameter_sizes": [
@@ -12485,7 +12485,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 807700,
+      "pulls": 811600,
       "tag_count": 48,
       "source_updated_at": "2026-05-19T21:58:00Z",
       "parameter_sizes": [
@@ -12574,7 +12574,7 @@
       "availability": "local",
       "capabilities": [],
       "applications": [],
-      "pulls": 797200,
+      "pulls": 798500,
       "tag_count": 17,
       "source_updated_at": "2023-10-29T06:00:00Z",
       "parameter_sizes": [
@@ -12663,7 +12663,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 787700,
+      "pulls": 788500,
       "tag_count": 7,
       "source_updated_at": "2025-09-27T00:46:00Z",
       "parameter_sizes": [
@@ -12735,7 +12735,7 @@
       "availability": "local",
       "capabilities": [],
       "applications": [],
-      "pulls": 783400,
+      "pulls": 784100,
       "tag_count": 18,
       "source_updated_at": "2024-01-30T09:39:00Z",
       "parameter_sizes": [
@@ -12823,7 +12823,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 774000,
+      "pulls": 774800,
       "tag_count": 17,
       "source_updated_at": "2024-09-18T20:21:00Z",
       "parameter_sizes": [
@@ -12908,7 +12908,7 @@
         "vision"
       ],
       "applications": [],
-      "pulls": 763600,
+      "pulls": 765000,
       "tag_count": 3,
       "source_updated_at": "2025-11-19T20:26:00Z",
       "parameter_sizes": [
@@ -12979,7 +12979,7 @@
       "availability": "local",
       "capabilities": [],
       "applications": [],
-      "pulls": 746700,
+      "pulls": 747600,
       "tag_count": 17,
       "source_updated_at": "2024-07-09T01:33:00Z",
       "parameter_sizes": [
@@ -13060,7 +13060,7 @@
       "availability": "local",
       "capabilities": [],
       "applications": [],
-      "pulls": 730200,
+      "pulls": 730900,
       "tag_count": 9,
       "source_updated_at": "2024-11-18T07:31:00Z",
       "parameter_sizes": [
@@ -13130,7 +13130,7 @@
       "availability": "local",
       "capabilities": [],
       "applications": [],
-      "pulls": 697300,
+      "pulls": 697900,
       "tag_count": 18,
       "source_updated_at": "2023-10-28T15:29:00Z",
       "parameter_sizes": [
@@ -13218,7 +13218,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 676800,
+      "pulls": 677400,
       "tag_count": 17,
       "source_updated_at": "2024-10-16T23:10:00Z",
       "parameter_sizes": [
@@ -13301,7 +13301,7 @@
       "availability": "local",
       "capabilities": [],
       "applications": [],
-      "pulls": 663400,
+      "pulls": 664800,
       "tag_count": 13,
       "source_updated_at": "2024-12-10T08:03:00Z",
       "parameter_sizes": [
@@ -13372,7 +13372,7 @@
       "availability": "local",
       "capabilities": [],
       "applications": [],
-      "pulls": 660200,
+      "pulls": 660800,
       "tag_count": 17,
       "source_updated_at": "2024-09-09T05:16:00Z",
       "parameter_sizes": [
@@ -13445,6 +13445,90 @@
       "license": null
     },
     {
+      "slug": "inkling-2-mini",
+      "name": "inkling-2-mini",
+      "description": "Thinking Machines' small open-weights model: 26B parameters, 5.4B active, with looped layers for more computation per token.",
+      "source_url": "https://ollama.com/library/inkling-2-mini",
+      "status": "active",
+      "availability": "local",
+      "capabilities": [
+        "thinking",
+        "tools",
+        "vision"
+      ],
+      "applications": [
+        "Claude Code",
+        "Hermes Agent",
+        "OpenClaw",
+        "OpenCode"
+      ],
+      "pulls": 658600,
+      "tag_count": 5,
+      "source_updated_at": "2026-12-15T19:12:00Z",
+      "parameter_sizes": [
+        "26b-a5b"
+      ],
+      "min_download_size_bytes": 19000000000,
+      "max_download_size_bytes": 20000000000,
+      "max_context_window": 1000000,
+      "categories": [
+        "chat",
+        "coding",
+        "vision",
+        "tools",
+        "reasoning"
+      ],
+      "input_modalities": [
+        "image",
+        "text"
+      ],
+      "quantizations": [
+        "IQ4_NL",
+        "NVFP4"
+      ],
+      "local_variant_count": 5,
+      "cloud_variant_count": 0,
+      "default_variant": {
+        "ref": "inkling-2-mini:latest",
+        "tag": "latest",
+        "digest": "db8beafa411a",
+        "availability": "local",
+        "download_size_bytes": null,
+        "parameter": null,
+        "quantization": null,
+        "context_window": 1000000,
+        "input_modalities": [
+          "text",
+          "image"
+        ],
+        "source_updated_at": null,
+        "is_default": true
+      },
+      "smallest_local_variant": {
+        "ref": "inkling-2-mini:26b-a5b-iq4_NL",
+        "tag": "26b-a5b-iq4_NL",
+        "digest": "7a228e6f7e55",
+        "availability": "local",
+        "download_size_bytes": 19000000000,
+        "parameter": {
+          "raw": "26b-a5b",
+          "total_billion": 26.0,
+          "active_billion": 5.0
+        },
+        "quantization": "IQ4_NL",
+        "context_window": 1000000,
+        "input_modalities": [
+          "text",
+          "image"
+        ],
+        "source_updated_at": null,
+        "is_default": false
+      },
+      "cloud_variant": null,
+      "family": null,
+      "license": null
+    },
+    {
       "slug": "codeup",
       "name": "codeup",
       "description": "Great code generation model based on Llama2.",
@@ -13453,7 +13537,7 @@
       "availability": "local",
       "capabilities": [],
       "applications": [],
-      "pulls": 649100,
+      "pulls": 650000,
       "tag_count": 19,
       "source_updated_at": "2023-10-29T06:38:00Z",
       "parameter_sizes": [
@@ -13526,90 +13610,6 @@
       "license": null
     },
     {
-      "slug": "inkling-2-mini",
-      "name": "inkling-2-mini",
-      "description": "Thinking Machines' small open-weights model: 26B parameters, 5.4B active, with looped layers for more computation per token.",
-      "source_url": "https://ollama.com/library/inkling-2-mini",
-      "status": "active",
-      "availability": "local",
-      "capabilities": [
-        "thinking",
-        "tools",
-        "vision"
-      ],
-      "applications": [
-        "Claude Code",
-        "Hermes Agent",
-        "OpenClaw",
-        "OpenCode"
-      ],
-      "pulls": 647700,
-      "tag_count": 5,
-      "source_updated_at": "2026-12-15T19:12:00Z",
-      "parameter_sizes": [
-        "26b-a5b"
-      ],
-      "min_download_size_bytes": 19000000000,
-      "max_download_size_bytes": 20000000000,
-      "max_context_window": 1000000,
-      "categories": [
-        "chat",
-        "coding",
-        "vision",
-        "tools",
-        "reasoning"
-      ],
-      "input_modalities": [
-        "image",
-        "text"
-      ],
-      "quantizations": [
-        "IQ4_NL",
-        "NVFP4"
-      ],
-      "local_variant_count": 5,
-      "cloud_variant_count": 0,
-      "default_variant": {
-        "ref": "inkling-2-mini:latest",
-        "tag": "latest",
-        "digest": "db8beafa411a",
-        "availability": "local",
-        "download_size_bytes": null,
-        "parameter": null,
-        "quantization": null,
-        "context_window": 1000000,
-        "input_modalities": [
-          "text",
-          "image"
-        ],
-        "source_updated_at": null,
-        "is_default": true
-      },
-      "smallest_local_variant": {
-        "ref": "inkling-2-mini:26b-a5b-iq4_NL",
-        "tag": "26b-a5b-iq4_NL",
-        "digest": "7a228e6f7e55",
-        "availability": "local",
-        "download_size_bytes": 19000000000,
-        "parameter": {
-          "raw": "26b-a5b",
-          "total_billion": 26.0,
-          "active_billion": 5.0
-        },
-        "quantization": "IQ4_NL",
-        "context_window": 1000000,
-        "input_modalities": [
-          "text",
-          "image"
-        ],
-        "source_updated_at": null,
-        "is_default": false
-      },
-      "cloud_variant": null,
-      "family": null,
-      "license": null
-    },
-    {
       "slug": "qwen3-next",
       "name": "qwen3-next",
       "description": "The first installment in the Qwen3-Next series with strong performance in terms of both parameter efficiency and inference speed.",
@@ -13626,7 +13626,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 646000,
+      "pulls": 646600,
       "tag_count": 9,
       "source_updated_at": "2025-12-05T04:37:00Z",
       "parameter_sizes": [
@@ -13691,6 +13691,97 @@
       "license": null
     },
     {
+      "slug": "ornith-1.5",
+      "name": "ornith-1.5",
+      "description": "Chirp Chirp! 🐦 We are introducing Ornith-1.5, a major step toward building foundation models through end-to-end self-improvement.",
+      "source_url": "https://ollama.com/library/ornith-1.5",
+      "status": "active",
+      "availability": "local",
+      "capabilities": [
+        "thinking",
+        "tools",
+        "vision"
+      ],
+      "applications": [
+        "Claude Code",
+        "Hermes Agent",
+        "OpenClaw",
+        "OpenCode"
+      ],
+      "pulls": 646400,
+      "tag_count": 6,
+      "source_updated_at": "2026-10-20T13:50:00Z",
+      "parameter_sizes": [
+        "9b",
+        "35b",
+        "122b",
+        "397b"
+      ],
+      "min_download_size_bytes": 6600000000,
+      "max_download_size_bytes": 242000000000,
+      "max_context_window": 256000,
+      "categories": [
+        "chat",
+        "coding",
+        "vision",
+        "tools",
+        "reasoning"
+      ],
+      "input_modalities": [
+        "image",
+        "text"
+      ],
+      "quantizations": [
+        "NVFP4",
+        "Q4_K_M"
+      ],
+      "local_variant_count": 6,
+      "cloud_variant_count": 0,
+      "default_variant": {
+        "ref": "ornith-1.5:9b",
+        "tag": "9b",
+        "digest": "e5df7dcdd8a2",
+        "availability": "local",
+        "download_size_bytes": 6600000000,
+        "parameter": {
+          "raw": "9b",
+          "total_billion": 9.0,
+          "active_billion": null
+        },
+        "quantization": null,
+        "context_window": 256000,
+        "input_modalities": [
+          "text",
+          "image"
+        ],
+        "source_updated_at": null,
+        "is_default": true
+      },
+      "smallest_local_variant": {
+        "ref": "ornith-1.5:9b",
+        "tag": "9b",
+        "digest": "e5df7dcdd8a2",
+        "availability": "local",
+        "download_size_bytes": 6600000000,
+        "parameter": {
+          "raw": "9b",
+          "total_billion": 9.0,
+          "active_billion": null
+        },
+        "quantization": null,
+        "context_window": 256000,
+        "input_modalities": [
+          "text",
+          "image"
+        ],
+        "source_updated_at": null,
+        "is_default": true
+      },
+      "cloud_variant": null,
+      "family": null,
+      "license": null
+    },
+    {
       "slug": "athene-v2",
       "name": "athene-v2",
       "description": "Athene-V2 is a 72B parameter model which excels at code completion, mathematics, and log extraction tasks.",
@@ -13706,7 +13797,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 642400,
+      "pulls": 643300,
       "tag_count": 17,
       "source_updated_at": "2024-11-15T23:37:00Z",
       "parameter_sizes": [
@@ -13781,97 +13872,6 @@
       "license": null
     },
     {
-      "slug": "ornith-1.5",
-      "name": "ornith-1.5",
-      "description": "Chirp Chirp! 🐦 We are introducing Ornith-1.5, a major step toward building foundation models through end-to-end self-improvement.",
-      "source_url": "https://ollama.com/library/ornith-1.5",
-      "status": "active",
-      "availability": "local",
-      "capabilities": [
-        "thinking",
-        "tools",
-        "vision"
-      ],
-      "applications": [
-        "Claude Code",
-        "Hermes Agent",
-        "OpenClaw",
-        "OpenCode"
-      ],
-      "pulls": 641900,
-      "tag_count": 6,
-      "source_updated_at": "2026-10-20T13:50:00Z",
-      "parameter_sizes": [
-        "9b",
-        "35b",
-        "122b",
-        "397b"
-      ],
-      "min_download_size_bytes": 6600000000,
-      "max_download_size_bytes": 242000000000,
-      "max_context_window": 256000,
-      "categories": [
-        "chat",
-        "coding",
-        "vision",
-        "tools",
-        "reasoning"
-      ],
-      "input_modalities": [
-        "image",
-        "text"
-      ],
-      "quantizations": [
-        "NVFP4",
-        "Q4_K_M"
-      ],
-      "local_variant_count": 6,
-      "cloud_variant_count": 0,
-      "default_variant": {
-        "ref": "ornith-1.5:9b",
-        "tag": "9b",
-        "digest": "e5df7dcdd8a2",
-        "availability": "local",
-        "download_size_bytes": 6600000000,
-        "parameter": {
-          "raw": "9b",
-          "total_billion": 9.0,
-          "active_billion": null
-        },
-        "quantization": null,
-        "context_window": 256000,
-        "input_modalities": [
-          "text",
-          "image"
-        ],
-        "source_updated_at": null,
-        "is_default": true
-      },
-      "smallest_local_variant": {
-        "ref": "ornith-1.5:9b",
-        "tag": "9b",
-        "digest": "e5df7dcdd8a2",
-        "availability": "local",
-        "download_size_bytes": 6600000000,
-        "parameter": {
-          "raw": "9b",
-          "total_billion": 9.0,
-          "active_billion": null
-        },
-        "quantization": null,
-        "context_window": 256000,
-        "input_modalities": [
-          "text",
-          "image"
-        ],
-        "source_updated_at": null,
-        "is_default": true
-      },
-      "cloud_variant": null,
-      "family": null,
-      "license": null
-    },
-    {
       "slug": "nous-hermes2-mixtral",
       "name": "nous-hermes2-mixtral",
       "description": "The Nous Hermes 2 model from Nous Research, now trained over Mixtral.",
@@ -13880,7 +13880,7 @@
       "availability": "local",
       "capabilities": [],
       "applications": [],
-      "pulls": 637400,
+      "pulls": 638000,
       "tag_count": 18,
       "source_updated_at": "2024-12-20T01:05:00Z",
       "parameter_sizes": [
@@ -13961,7 +13961,7 @@
       "availability": "local",
       "capabilities": [],
       "applications": [],
-      "pulls": 619200,
+      "pulls": 619800,
       "tag_count": 17,
       "source_updated_at": "2024-07-22T23:54:00Z",
       "parameter_sizes": [
@@ -14042,7 +14042,7 @@
       "availability": "local",
       "capabilities": [],
       "applications": [],
-      "pulls": 617900,
+      "pulls": 618500,
       "tag_count": 18,
       "source_updated_at": "2023-12-27T20:51:00Z",
       "parameter_sizes": [
@@ -14123,7 +14123,7 @@
       "availability": "local",
       "capabilities": [],
       "applications": [],
-      "pulls": 615600,
+      "pulls": 616200,
       "tag_count": 19,
       "source_updated_at": "2024-01-11T01:25:00Z",
       "parameter_sizes": [
@@ -14204,7 +14204,7 @@
       "availability": "local",
       "capabilities": [],
       "applications": [],
-      "pulls": 613200,
+      "pulls": 613800,
       "tag_count": 17,
       "source_updated_at": "2024-07-16T17:04:00Z",
       "parameter_sizes": [
@@ -14285,7 +14285,7 @@
       "availability": "local",
       "capabilities": [],
       "applications": [],
-      "pulls": 608400,
+      "pulls": 609000,
       "tag_count": 18,
       "source_updated_at": "2024-09-18T22:27:00Z",
       "parameter_sizes": [
@@ -14366,7 +14366,7 @@
       "availability": "local",
       "capabilities": [],
       "applications": [],
-      "pulls": 603800,
+      "pulls": 604400,
       "tag_count": 18,
       "source_updated_at": "2023-12-05T23:59:00Z",
       "parameter_sizes": [
@@ -14447,7 +14447,7 @@
       "availability": "local",
       "capabilities": [],
       "applications": [],
-      "pulls": 591700,
+      "pulls": 592300,
       "tag_count": 17,
       "source_updated_at": "2023-12-27T20:51:00Z",
       "parameter_sizes": [
@@ -14528,7 +14528,7 @@
       "availability": "local",
       "capabilities": [],
       "applications": [],
-      "pulls": 591100,
+      "pulls": 591600,
       "tag_count": 18,
       "source_updated_at": "2023-12-29T22:06:00Z",
       "parameter_sizes": [
@@ -14609,7 +14609,7 @@
       "availability": "local",
       "capabilities": [],
       "applications": [],
-      "pulls": 586600,
+      "pulls": 587200,
       "tag_count": 17,
       "source_updated_at": "2024-05-14T01:46:00Z",
       "parameter_sizes": [
@@ -14690,7 +14690,7 @@
       "availability": "local",
       "capabilities": [],
       "applications": [],
-      "pulls": 585900,
+      "pulls": 586500,
       "tag_count": 18,
       "source_updated_at": "2023-12-29T03:35:00Z",
       "parameter_sizes": [
@@ -14771,7 +14771,7 @@
       "availability": "local",
       "capabilities": [],
       "applications": [],
-      "pulls": 584800,
+      "pulls": 585500,
       "tag_count": 17,
       "source_updated_at": "2024-09-18T18:29:00Z",
       "parameter_sizes": [
@@ -14860,7 +14860,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 583600,
+      "pulls": 585500,
       "tag_count": 2,
       "source_updated_at": "2026-08-13T15:00:00Z",
       "parameter_sizes": [],
@@ -14914,81 +14914,6 @@
       "license": null
     },
     {
-      "slug": "minimax-m3",
-      "name": "minimax-m3",
-      "description": "MiniMax M3: Coding & Agentic Frontier. 1M context window. Native Multimodality.",
-      "source_url": "https://ollama.com/library/minimax-m3",
-      "status": "active",
-      "availability": "cloud",
-      "capabilities": [
-        "thinking",
-        "tools",
-        "vision"
-      ],
-      "applications": [
-        "Claude Code",
-        "Hermes Agent",
-        "OpenClaw",
-        "OpenCode"
-      ],
-      "pulls": 579500,
-      "tag_count": 1,
-      "source_updated_at": "2026-06-01T01:34:00Z",
-      "parameter_sizes": [],
-      "min_download_size_bytes": null,
-      "max_download_size_bytes": null,
-      "max_context_window": 512000,
-      "categories": [
-        "chat",
-        "coding",
-        "vision",
-        "tools",
-        "reasoning"
-      ],
-      "input_modalities": [
-        "image",
-        "text"
-      ],
-      "quantizations": [],
-      "local_variant_count": 0,
-      "cloud_variant_count": 1,
-      "default_variant": {
-        "ref": "minimax-m3:cloud",
-        "tag": "cloud",
-        "digest": "d03a959f45c0",
-        "availability": "cloud",
-        "download_size_bytes": null,
-        "parameter": null,
-        "quantization": null,
-        "context_window": 512000,
-        "input_modalities": [
-          "text",
-          "image"
-        ],
-        "source_updated_at": null,
-        "is_default": true
-      },
-      "smallest_local_variant": null,
-      "cloud_variant": {
-        "ref": "minimax-m3:cloud",
-        "tag": "cloud",
-        "digest": "d03a959f45c0",
-        "availability": "cloud",
-        "download_size_bytes": null,
-        "parameter": null,
-        "quantization": null,
-        "context_window": 512000,
-        "input_modalities": [
-          "text",
-          "image"
-        ],
-        "source_updated_at": null,
-        "is_default": true
-      },
-      "family": null,
-      "license": null
-    },
-    {
       "slug": "duckdb-nsql",
       "name": "duckdb-nsql",
       "description": "7B parameter text-to-SQL model made by MotherDuck and Numbers Station.",
@@ -14997,7 +14922,7 @@
       "availability": "local",
       "capabilities": [],
       "applications": [],
-      "pulls": 578900,
+      "pulls": 580200,
       "tag_count": 17,
       "source_updated_at": "2024-01-29T23:52:00Z",
       "parameter_sizes": [
@@ -15070,6 +14995,168 @@
       "license": null
     },
     {
+      "slug": "minimax-m3",
+      "name": "minimax-m3",
+      "description": "MiniMax M3: Coding & Agentic Frontier. 1M context window. Native Multimodality.",
+      "source_url": "https://ollama.com/library/minimax-m3",
+      "status": "active",
+      "availability": "cloud",
+      "capabilities": [
+        "thinking",
+        "tools",
+        "vision"
+      ],
+      "applications": [
+        "Claude Code",
+        "Hermes Agent",
+        "OpenClaw",
+        "OpenCode"
+      ],
+      "pulls": 580200,
+      "tag_count": 1,
+      "source_updated_at": "2026-06-01T01:34:00Z",
+      "parameter_sizes": [],
+      "min_download_size_bytes": null,
+      "max_download_size_bytes": null,
+      "max_context_window": 512000,
+      "categories": [
+        "chat",
+        "coding",
+        "vision",
+        "tools",
+        "reasoning"
+      ],
+      "input_modalities": [
+        "image",
+        "text"
+      ],
+      "quantizations": [],
+      "local_variant_count": 0,
+      "cloud_variant_count": 1,
+      "default_variant": {
+        "ref": "minimax-m3:cloud",
+        "tag": "cloud",
+        "digest": "d03a959f45c0",
+        "availability": "cloud",
+        "download_size_bytes": null,
+        "parameter": null,
+        "quantization": null,
+        "context_window": 512000,
+        "input_modalities": [
+          "text",
+          "image"
+        ],
+        "source_updated_at": null,
+        "is_default": true
+      },
+      "smallest_local_variant": null,
+      "cloud_variant": {
+        "ref": "minimax-m3:cloud",
+        "tag": "cloud",
+        "digest": "d03a959f45c0",
+        "availability": "cloud",
+        "download_size_bytes": null,
+        "parameter": null,
+        "quantization": null,
+        "context_window": 512000,
+        "input_modalities": [
+          "text",
+          "image"
+        ],
+        "source_updated_at": null,
+        "is_default": true
+      },
+      "family": null,
+      "license": null
+    },
+    {
+      "slug": "muse-glimmer",
+      "name": "muse-glimmer",
+      "description": "Meta's latest open model built for always-on local agents. 30B parameters, licensed under Apache 2.0 and runs on a single GPU — tuned for tool use, long tasks, and failure recovery.",
+      "source_url": "https://ollama.com/library/muse-glimmer",
+      "status": "active",
+      "availability": "local",
+      "capabilities": [
+        "thinking",
+        "tools",
+        "vision"
+      ],
+      "applications": [
+        "Claude Code",
+        "Hermes Agent",
+        "OpenClaw",
+        "OpenCode"
+      ],
+      "pulls": 571300,
+      "tag_count": 15,
+      "source_updated_at": "2026-08-28T19:09:00Z",
+      "parameter_sizes": [
+        "30b"
+      ],
+      "min_download_size_bytes": 17000000000,
+      "max_download_size_bytes": 65000000000,
+      "max_context_window": 128000,
+      "categories": [
+        "chat",
+        "coding",
+        "vision",
+        "tools",
+        "reasoning"
+      ],
+      "input_modalities": [
+        "image",
+        "text"
+      ],
+      "quantizations": [
+        "BF16",
+        "MXFP8",
+        "NVFP4",
+        "Q4_K_M",
+        "Q8_0"
+      ],
+      "local_variant_count": 15,
+      "cloud_variant_count": 0,
+      "default_variant": {
+        "ref": "muse-glimmer:latest",
+        "tag": "latest",
+        "digest": "de878ce33ad8",
+        "availability": "local",
+        "download_size_bytes": 18000000000,
+        "parameter": null,
+        "quantization": null,
+        "context_window": 128000,
+        "input_modalities": [
+          "text",
+          "image"
+        ],
+        "source_updated_at": null,
+        "is_default": true
+      },
+      "smallest_local_variant": {
+        "ref": "muse-glimmer:30b-nvfp4",
+        "tag": "30b-nvfp4",
+        "digest": "6a78d632287f",
+        "availability": "local",
+        "download_size_bytes": 17000000000,
+        "parameter": {
+          "raw": "30b",
+          "total_billion": 30.0,
+          "active_billion": null
+        },
+        "quantization": "NVFP4",
+        "context_window": 128000,
+        "input_modalities": [
+          "text",
+          "image"
+        ],
+        "source_updated_at": null,
+        "is_default": false
+      },
+      "cloud_variant": null,
+      "family": null,
+      "license": null
+    },
+    {
       "slug": "firefunction-v2",
       "name": "firefunction-v2",
       "description": "An open weights function calling model based on Llama 3, competitive with GPT-4o function calling capabilities.",
@@ -15085,7 +15172,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 570100,
+      "pulls": 570700,
       "tag_count": 17,
       "source_updated_at": "2024-07-18T16:39:00Z",
       "parameter_sizes": [
@@ -15168,7 +15255,7 @@
       "availability": "local",
       "capabilities": [],
       "applications": [],
-      "pulls": 568600,
+      "pulls": 569200,
       "tag_count": 17,
       "source_updated_at": "2023-11-02T22:27:00Z",
       "parameter_sizes": [
@@ -15241,93 +15328,6 @@
       "license": null
     },
     {
-      "slug": "muse-glimmer",
-      "name": "muse-glimmer",
-      "description": "Meta's latest open model built for always-on local agents. 30B parameters, licensed under Apache 2.0 and runs on a single GPU — tuned for tool use, long tasks, and failure recovery.",
-      "source_url": "https://ollama.com/library/muse-glimmer",
-      "status": "active",
-      "availability": "local",
-      "capabilities": [
-        "thinking",
-        "tools",
-        "vision"
-      ],
-      "applications": [
-        "Claude Code",
-        "Hermes Agent",
-        "OpenClaw",
-        "OpenCode"
-      ],
-      "pulls": 567800,
-      "tag_count": 15,
-      "source_updated_at": "2026-08-28T19:09:00Z",
-      "parameter_sizes": [
-        "30b"
-      ],
-      "min_download_size_bytes": 17000000000,
-      "max_download_size_bytes": 65000000000,
-      "max_context_window": 128000,
-      "categories": [
-        "chat",
-        "coding",
-        "vision",
-        "tools",
-        "reasoning"
-      ],
-      "input_modalities": [
-        "image",
-        "text"
-      ],
-      "quantizations": [
-        "BF16",
-        "MXFP8",
-        "NVFP4",
-        "Q4_K_M",
-        "Q8_0"
-      ],
-      "local_variant_count": 15,
-      "cloud_variant_count": 0,
-      "default_variant": {
-        "ref": "muse-glimmer:latest",
-        "tag": "latest",
-        "digest": "de878ce33ad8",
-        "availability": "local",
-        "download_size_bytes": 18000000000,
-        "parameter": null,
-        "quantization": null,
-        "context_window": 128000,
-        "input_modalities": [
-          "text",
-          "image"
-        ],
-        "source_updated_at": null,
-        "is_default": true
-      },
-      "smallest_local_variant": {
-        "ref": "muse-glimmer:30b-nvfp4",
-        "tag": "30b-nvfp4",
-        "digest": "6a78d632287f",
-        "availability": "local",
-        "download_size_bytes": 17000000000,
-        "parameter": {
-          "raw": "30b",
-          "total_billion": 30.0,
-          "active_billion": null
-        },
-        "quantization": "NVFP4",
-        "context_window": 128000,
-        "input_modalities": [
-          "text",
-          "image"
-        ],
-        "source_updated_at": null,
-        "is_default": false
-      },
-      "cloud_variant": null,
-      "family": null,
-      "license": null
-    },
-    {
       "slug": "rnj-1",
       "name": "rnj-1",
       "description": "Rnj-1 is a family of 8B parameter open-weight, dense models trained from scratch by Essential AI, optimized for code and STEM with capabilities on par with SOTA open-weight models.",
@@ -15343,7 +15343,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 566900,
+      "pulls": 567800,
       "tag_count": 5,
       "source_updated_at": "2025-12-09T07:48:00Z",
       "parameter_sizes": [
@@ -15423,7 +15423,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 565700,
+      "pulls": 566900,
       "tag_count": 1,
       "source_updated_at": "2026-04-20T20:09:00Z",
       "parameter_sizes": [],
@@ -15489,7 +15489,7 @@
       "availability": "local",
       "capabilities": [],
       "applications": [],
-      "pulls": 561500,
+      "pulls": 562000,
       "tag_count": 17,
       "source_updated_at": "2023-10-28T19:41:00Z",
       "parameter_sizes": [
@@ -15570,7 +15570,7 @@
       "availability": "local",
       "capabilities": [],
       "applications": [],
-      "pulls": 554100,
+      "pulls": 554700,
       "tag_count": 17,
       "source_updated_at": "2023-10-29T07:52:00Z",
       "parameter_sizes": [
@@ -15651,7 +15651,7 @@
       "availability": "local",
       "capabilities": [],
       "applications": [],
-      "pulls": 550800,
+      "pulls": 551700,
       "tag_count": 16,
       "source_updated_at": "2023-10-29T10:48:00Z",
       "parameter_sizes": [
@@ -15733,7 +15733,7 @@
         "embedding"
       ],
       "applications": [],
-      "pulls": 545900,
+      "pulls": 547200,
       "tag_count": 3,
       "source_updated_at": "2024-12-04T23:57:00Z",
       "parameter_sizes": [
@@ -15788,7 +15788,7 @@
         "vision"
       ],
       "applications": [],
-      "pulls": 545500,
+      "pulls": 546900,
       "tag_count": 9,
       "source_updated_at": "2026-04-16T00:08:00Z",
       "parameter_sizes": [
@@ -15862,7 +15862,7 @@
       "availability": "local",
       "capabilities": [],
       "applications": [],
-      "pulls": 544600,
+      "pulls": 546000,
       "tag_count": 16,
       "source_updated_at": "2023-11-17T21:54:00Z",
       "parameter_sizes": [
@@ -15951,7 +15951,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 530200,
+      "pulls": 531100,
       "tag_count": 1,
       "source_updated_at": "2026-08-28T15:00:00Z",
       "parameter_sizes": [],
@@ -16021,7 +16021,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 526900,
+      "pulls": 528200,
       "tag_count": 15,
       "source_updated_at": "2025-12-16T05:55:00Z",
       "parameter_sizes": [
@@ -16101,7 +16101,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 509000,
+      "pulls": 509700,
       "tag_count": 9,
       "source_updated_at": "2025-02-26T05:48:00Z",
       "parameter_sizes": [
@@ -16175,7 +16175,7 @@
         "embedding"
       ],
       "applications": [],
-      "pulls": 486100,
+      "pulls": 487700,
       "tag_count": 6,
       "source_updated_at": "2024-12-18T04:11:00Z",
       "parameter_sizes": [
@@ -16237,7 +16237,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 484900,
+      "pulls": 487700,
       "tag_count": 10,
       "source_updated_at": "2026-10-15T06:20:00Z",
       "parameter_sizes": [
@@ -16322,7 +16322,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 467800,
+      "pulls": 468700,
       "tag_count": 5,
       "source_updated_at": "2026-05-05T23:14:00Z",
       "parameter_sizes": [
@@ -16405,7 +16405,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 466300,
+      "pulls": 468100,
       "tag_count": 5,
       "source_updated_at": "2025-12-12T01:21:00Z",
       "parameter_sizes": [
@@ -16476,7 +16476,7 @@
       "availability": "local",
       "capabilities": [],
       "applications": [],
-      "pulls": 464300,
+      "pulls": 465000,
       "tag_count": 13,
       "source_updated_at": "2024-12-04T08:10:00Z",
       "parameter_sizes": [
@@ -16539,76 +16539,6 @@
       "license": null
     },
     {
-      "slug": "r1-1776",
-      "name": "r1-1776",
-      "description": "A version of the DeepSeek-R1 model that has been post trained to provide unbiased, accurate, and factual information by Perplexity.",
-      "source_url": "https://ollama.com/library/r1-1776",
-      "status": "active",
-      "availability": "local",
-      "capabilities": [],
-      "applications": [],
-      "pulls": 454400,
-      "tag_count": 9,
-      "source_updated_at": "2025-02-21T15:28:00Z",
-      "parameter_sizes": [
-        "70b",
-        "671b"
-      ],
-      "min_download_size_bytes": 43000000000,
-      "max_download_size_bytes": 1300000000000,
-      "max_context_window": 128000,
-      "categories": [
-        "chat"
-      ],
-      "input_modalities": [
-        "text"
-      ],
-      "quantizations": [
-        "FP16",
-        "Q4_K_M",
-        "Q8_0"
-      ],
-      "local_variant_count": 9,
-      "cloud_variant_count": 0,
-      "default_variant": {
-        "ref": "r1-1776:latest",
-        "tag": "latest",
-        "digest": "140ea940f21d",
-        "availability": "local",
-        "download_size_bytes": 43000000000,
-        "parameter": null,
-        "quantization": null,
-        "context_window": 128000,
-        "input_modalities": [
-          "text"
-        ],
-        "source_updated_at": null,
-        "is_default": true
-      },
-      "smallest_local_variant": {
-        "ref": "r1-1776:70b",
-        "tag": "70b",
-        "digest": "140ea940f21d",
-        "availability": "local",
-        "download_size_bytes": 43000000000,
-        "parameter": {
-          "raw": "70b",
-          "total_billion": 70.0,
-          "active_billion": null
-        },
-        "quantization": null,
-        "context_window": 128000,
-        "input_modalities": [
-          "text"
-        ],
-        "source_updated_at": null,
-        "is_default": false
-      },
-      "cloud_variant": null,
-      "family": null,
-      "license": null
-    },
-    {
       "slug": "granite4.2",
       "name": "granite4.2",
       "description": "IBM Granite Models are a family of enterprise-ready, open foundation models that support multilingual capabilities, coding, retrieval-augmented generation (RAG), tool use, thinking and structured JSON output. Released under Apache 2.0 license.",
@@ -16617,7 +16547,7 @@
       "availability": "local",
       "capabilities": [],
       "applications": [],
-      "pulls": 452500,
+      "pulls": 457900,
       "tag_count": 49,
       "source_updated_at": "2026-08-27T21:41:00Z",
       "parameter_sizes": [
@@ -16692,23 +16622,23 @@
       "license": null
     },
     {
-      "slug": "tulu3",
-      "name": "tulu3",
-      "description": "Tülu 3 is a leading instruction following model family, offering fully open-source data, code, and recipes by the The Allen Institute for AI.",
-      "source_url": "https://ollama.com/library/tulu3",
+      "slug": "r1-1776",
+      "name": "r1-1776",
+      "description": "A version of the DeepSeek-R1 model that has been post trained to provide unbiased, accurate, and factual information by Perplexity.",
+      "source_url": "https://ollama.com/library/r1-1776",
       "status": "active",
       "availability": "local",
       "capabilities": [],
       "applications": [],
-      "pulls": 450400,
+      "pulls": 454900,
       "tag_count": 9,
-      "source_updated_at": "2024-12-21T03:58:00Z",
+      "source_updated_at": "2025-02-21T15:28:00Z",
       "parameter_sizes": [
-        "8b",
-        "70b"
+        "70b",
+        "671b"
       ],
-      "min_download_size_bytes": 4900000000,
-      "max_download_size_bytes": 141000000000,
+      "min_download_size_bytes": 43000000000,
+      "max_download_size_bytes": 1300000000000,
       "max_context_window": 128000,
       "categories": [
         "chat"
@@ -16724,11 +16654,11 @@
       "local_variant_count": 9,
       "cloud_variant_count": 0,
       "default_variant": {
-        "ref": "tulu3:latest",
+        "ref": "r1-1776:latest",
         "tag": "latest",
-        "digest": "7119be59a531",
+        "digest": "140ea940f21d",
         "availability": "local",
-        "download_size_bytes": 4900000000,
+        "download_size_bytes": 43000000000,
         "parameter": null,
         "quantization": null,
         "context_window": 128000,
@@ -16739,14 +16669,14 @@
         "is_default": true
       },
       "smallest_local_variant": {
-        "ref": "tulu3:8b",
-        "tag": "8b",
-        "digest": "7119be59a531",
+        "ref": "r1-1776:70b",
+        "tag": "70b",
+        "digest": "140ea940f21d",
         "availability": "local",
-        "download_size_bytes": 4900000000,
+        "download_size_bytes": 43000000000,
         "parameter": {
-          "raw": "8b",
-          "total_billion": 8.0,
+          "raw": "70b",
+          "total_billion": 70.0,
           "active_billion": null
         },
         "quantization": null,
@@ -16779,7 +16709,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 445200,
+      "pulls": 452100,
       "tag_count": 5,
       "source_updated_at": "2026-12-14T22:02:00Z",
       "parameter_sizes": [
@@ -16860,6 +16790,76 @@
       "license": null
     },
     {
+      "slug": "tulu3",
+      "name": "tulu3",
+      "description": "Tülu 3 is a leading instruction following model family, offering fully open-source data, code, and recipes by the The Allen Institute for AI.",
+      "source_url": "https://ollama.com/library/tulu3",
+      "status": "active",
+      "availability": "local",
+      "capabilities": [],
+      "applications": [],
+      "pulls": 450900,
+      "tag_count": 9,
+      "source_updated_at": "2024-12-21T03:58:00Z",
+      "parameter_sizes": [
+        "8b",
+        "70b"
+      ],
+      "min_download_size_bytes": 4900000000,
+      "max_download_size_bytes": 141000000000,
+      "max_context_window": 128000,
+      "categories": [
+        "chat"
+      ],
+      "input_modalities": [
+        "text"
+      ],
+      "quantizations": [
+        "FP16",
+        "Q4_K_M",
+        "Q8_0"
+      ],
+      "local_variant_count": 9,
+      "cloud_variant_count": 0,
+      "default_variant": {
+        "ref": "tulu3:latest",
+        "tag": "latest",
+        "digest": "7119be59a531",
+        "availability": "local",
+        "download_size_bytes": 4900000000,
+        "parameter": null,
+        "quantization": null,
+        "context_window": 128000,
+        "input_modalities": [
+          "text"
+        ],
+        "source_updated_at": null,
+        "is_default": true
+      },
+      "smallest_local_variant": {
+        "ref": "tulu3:8b",
+        "tag": "8b",
+        "digest": "7119be59a531",
+        "availability": "local",
+        "download_size_bytes": 4900000000,
+        "parameter": {
+          "raw": "8b",
+          "total_billion": 8.0,
+          "active_billion": null
+        },
+        "quantization": null,
+        "context_window": 128000,
+        "input_modalities": [
+          "text"
+        ],
+        "source_updated_at": null,
+        "is_default": false
+      },
+      "cloud_variant": null,
+      "family": null,
+      "license": null
+    },
+    {
       "slug": "glm-5.2",
       "name": "glm-5.2",
       "description": "GLM-5.2 is Z.ai’s flagship model for the era of long-horizon tasks.",
@@ -16876,7 +16876,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 410500,
+      "pulls": 411400,
       "tag_count": 1,
       "source_updated_at": "2026-06-16T17:39:00Z",
       "parameter_sizes": [],
@@ -16938,7 +16938,7 @@
       "availability": "local",
       "capabilities": [],
       "applications": [],
-      "pulls": 409600,
+      "pulls": 410300,
       "tag_count": 7,
       "source_updated_at": "2024-04-16T04:18:00Z",
       "parameter_sizes": [
@@ -17012,7 +17012,7 @@
         "vision"
       ],
       "applications": [],
-      "pulls": 395200,
+      "pulls": 400600,
       "tag_count": 21,
       "source_updated_at": "2026-10-15T05:40:00Z",
       "parameter_sizes": [
@@ -17074,7 +17074,7 @@
       "availability": "local",
       "capabilities": [],
       "applications": [],
-      "pulls": 386100,
+      "pulls": 386900,
       "tag_count": 7,
       "source_updated_at": "2023-11-19T13:58:00Z",
       "parameter_sizes": [
@@ -17152,7 +17152,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 385900,
+      "pulls": 386800,
       "tag_count": 5,
       "source_updated_at": "2025-01-16T22:27:00Z",
       "parameter_sizes": [
@@ -17223,7 +17223,7 @@
       "availability": "local",
       "capabilities": [],
       "applications": [],
-      "pulls": 375200,
+      "pulls": 375800,
       "tag_count": 10,
       "source_updated_at": "2024-11-19T23:33:00Z",
       "parameter_sizes": [
@@ -17304,7 +17304,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 354600,
+      "pulls": 355600,
       "tag_count": 6,
       "source_updated_at": "2026-11-09T23:57:00Z",
       "parameter_sizes": [
@@ -17386,7 +17386,7 @@
       "availability": "local",
       "capabilities": [],
       "applications": [],
-      "pulls": 353300,
+      "pulls": 353900,
       "tag_count": 5,
       "source_updated_at": "2025-05-01T03:53:00Z",
       "parameter_sizes": [
@@ -17447,86 +17447,6 @@
       "license": null
     },
     {
-      "slug": "olmo-3.1",
-      "name": "olmo-3.1",
-      "description": "Olmo is a series of Open language models designed to enable the science of language models. These models are pre-trained on the Dolma 3 dataset and post-trained on the Dolci datasets.",
-      "source_url": "https://ollama.com/library/olmo-3.1",
-      "status": "active",
-      "availability": "local",
-      "capabilities": [
-        "thinking",
-        "tools"
-      ],
-      "applications": [
-        "Claude Code",
-        "Hermes Agent",
-        "OpenClaw",
-        "OpenCode"
-      ],
-      "pulls": 348800,
-      "tag_count": 10,
-      "source_updated_at": "2025-12-16T05:56:00Z",
-      "parameter_sizes": [
-        "32b"
-      ],
-      "min_download_size_bytes": 19000000000,
-      "max_download_size_bytes": 64000000000,
-      "max_context_window": 64000,
-      "categories": [
-        "chat",
-        "coding",
-        "tools",
-        "reasoning"
-      ],
-      "input_modalities": [
-        "text"
-      ],
-      "quantizations": [
-        "FP16",
-        "Q4_K_M",
-        "Q8_0"
-      ],
-      "local_variant_count": 10,
-      "cloud_variant_count": 0,
-      "default_variant": {
-        "ref": "olmo-3.1:latest",
-        "tag": "latest",
-        "digest": "223d4ec84d91",
-        "availability": "local",
-        "download_size_bytes": 19000000000,
-        "parameter": null,
-        "quantization": null,
-        "context_window": 64000,
-        "input_modalities": [
-          "text"
-        ],
-        "source_updated_at": null,
-        "is_default": true
-      },
-      "smallest_local_variant": {
-        "ref": "olmo-3.1:32b",
-        "tag": "32b",
-        "digest": "223d4ec84d91",
-        "availability": "local",
-        "download_size_bytes": 19000000000,
-        "parameter": {
-          "raw": "32b",
-          "total_billion": 32.0,
-          "active_billion": null
-        },
-        "quantization": null,
-        "context_window": 64000,
-        "input_modalities": [
-          "text"
-        ],
-        "source_updated_at": null,
-        "is_default": false
-      },
-      "cloud_variant": null,
-      "family": null,
-      "license": null
-    },
-    {
       "slug": "bonsai-2",
       "name": "bonsai-2",
       "description": "Bonsai 2 from Prism ML is a family of vision models built for ternary weights – smaller models with close to full-precision quality.",
@@ -17544,7 +17464,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 343800,
+      "pulls": 350800,
       "tag_count": 9,
       "source_updated_at": "2026-10-16T14:53:00Z",
       "parameter_sizes": [
@@ -17613,6 +17533,86 @@
       "license": null
     },
     {
+      "slug": "olmo-3.1",
+      "name": "olmo-3.1",
+      "description": "Olmo is a series of Open language models designed to enable the science of language models. These models are pre-trained on the Dolma 3 dataset and post-trained on the Dolci datasets.",
+      "source_url": "https://ollama.com/library/olmo-3.1",
+      "status": "active",
+      "availability": "local",
+      "capabilities": [
+        "thinking",
+        "tools"
+      ],
+      "applications": [
+        "Claude Code",
+        "Hermes Agent",
+        "OpenClaw",
+        "OpenCode"
+      ],
+      "pulls": 349700,
+      "tag_count": 10,
+      "source_updated_at": "2025-12-16T05:56:00Z",
+      "parameter_sizes": [
+        "32b"
+      ],
+      "min_download_size_bytes": 19000000000,
+      "max_download_size_bytes": 64000000000,
+      "max_context_window": 64000,
+      "categories": [
+        "chat",
+        "coding",
+        "tools",
+        "reasoning"
+      ],
+      "input_modalities": [
+        "text"
+      ],
+      "quantizations": [
+        "FP16",
+        "Q4_K_M",
+        "Q8_0"
+      ],
+      "local_variant_count": 10,
+      "cloud_variant_count": 0,
+      "default_variant": {
+        "ref": "olmo-3.1:latest",
+        "tag": "latest",
+        "digest": "223d4ec84d91",
+        "availability": "local",
+        "download_size_bytes": 19000000000,
+        "parameter": null,
+        "quantization": null,
+        "context_window": 64000,
+        "input_modalities": [
+          "text"
+        ],
+        "source_updated_at": null,
+        "is_default": true
+      },
+      "smallest_local_variant": {
+        "ref": "olmo-3.1:32b",
+        "tag": "32b",
+        "digest": "223d4ec84d91",
+        "availability": "local",
+        "download_size_bytes": 19000000000,
+        "parameter": {
+          "raw": "32b",
+          "total_billion": 32.0,
+          "active_billion": null
+        },
+        "quantization": null,
+        "context_window": 64000,
+        "input_modalities": [
+          "text"
+        ],
+        "source_updated_at": null,
+        "is_default": false
+      },
+      "cloud_variant": null,
+      "family": null,
+      "license": null
+    },
+    {
       "slug": "deepseek-v2.5",
       "name": "deepseek-v2.5",
       "description": "An upgraded version of DeekSeek-V2  that integrates the general and coding abilities of both DeepSeek-V2-Chat and DeepSeek-Coder-V2-Instruct.",
@@ -17621,7 +17621,7 @@
       "availability": "local",
       "capabilities": [],
       "applications": [],
-      "pulls": 335900,
+      "pulls": 336600,
       "tag_count": 7,
       "source_updated_at": "2024-09-11T19:31:00Z",
       "parameter_sizes": [
@@ -17694,7 +17694,7 @@
         "embedding"
       ],
       "applications": [],
-      "pulls": 330500,
+      "pulls": 331200,
       "tag_count": 3,
       "source_updated_at": "2024-08-07T00:04:00Z",
       "parameter_sizes": [
@@ -17756,7 +17756,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 299600,
+      "pulls": 305200,
       "tag_count": 8,
       "source_updated_at": "2026-11-03T16:14:00Z",
       "parameter_sizes": [
@@ -17843,7 +17843,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 298900,
+      "pulls": 300900,
       "tag_count": 1,
       "source_updated_at": "2026-08-26T14:00:00Z",
       "parameter_sizes": [],
@@ -17909,7 +17909,7 @@
       "availability": "local",
       "capabilities": [],
       "applications": [],
-      "pulls": 295800,
+      "pulls": 296100,
       "tag_count": 5,
       "source_updated_at": "2024-12-30T21:33:00Z",
       "parameter_sizes": [
@@ -17987,7 +17987,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 291800,
+      "pulls": 292500,
       "tag_count": 1,
       "source_updated_at": "2026-06-13T00:26:00Z",
       "parameter_sizes": [],
@@ -18055,7 +18055,7 @@
         "vision"
       ],
       "applications": [],
-      "pulls": 274500,
+      "pulls": 279300,
       "tag_count": 16,
       "source_updated_at": "2026-10-30T02:09:00Z",
       "parameter_sizes": [
@@ -18118,7 +18118,7 @@
         "vision"
       ],
       "applications": [],
-      "pulls": 274300,
+      "pulls": 275400,
       "tag_count": 5,
       "source_updated_at": "2026-04-16T00:04:00Z",
       "parameter_sizes": [
@@ -18183,6 +18183,69 @@
       "license": null
     },
     {
+      "slug": "tev1",
+      "name": "tev1",
+      "description": "A 4B decision model from Together AI for fast classification.",
+      "source_url": "https://ollama.com/library/tev1",
+      "status": "active",
+      "availability": "local",
+      "capabilities": [
+        "thinking",
+        "tools"
+      ],
+      "applications": [],
+      "pulls": 274300,
+      "tag_count": 13,
+      "source_updated_at": "2026-10-14T02:24:00Z",
+      "parameter_sizes": [
+        "0.8b",
+        "4b"
+      ],
+      "min_download_size_bytes": 797000000,
+      "max_download_size_bytes": 8700000000,
+      "max_context_window": 256000,
+      "categories": [
+        "chat",
+        "tools",
+        "reasoning"
+      ],
+      "input_modalities": [
+        "text"
+      ],
+      "quantizations": [
+        "BF16",
+        "MXFP8",
+        "NVFP4",
+        "Q4_K_M",
+        "Q8_0"
+      ],
+      "local_variant_count": 13,
+      "cloud_variant_count": 0,
+      "default_variant": null,
+      "smallest_local_variant": {
+        "ref": "tev1:0.8b-mxfp8",
+        "tag": "0.8b-mxfp8",
+        "digest": "c96262240cf8",
+        "availability": "local",
+        "download_size_bytes": 797000000,
+        "parameter": {
+          "raw": "0.8b",
+          "total_billion": 0.8,
+          "active_billion": null
+        },
+        "quantization": "MXFP8",
+        "context_window": 256000,
+        "input_modalities": [
+          "text"
+        ],
+        "source_updated_at": null,
+        "is_default": false
+      },
+      "cloud_variant": null,
+      "family": null,
+      "license": null
+    },
+    {
       "slug": "command-a",
       "name": "command-a",
       "description": "111 billion parameter model optimized for demanding enterprises that require fast, secure, and high-quality AI",
@@ -18198,7 +18261,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 272700,
+      "pulls": 273400,
       "tag_count": 5,
       "source_updated_at": "2025-03-13T12:39:00Z",
       "parameter_sizes": [
@@ -18261,69 +18324,6 @@
       "license": null
     },
     {
-      "slug": "tev1",
-      "name": "tev1",
-      "description": "A 4B decision model from Together AI for fast classification.",
-      "source_url": "https://ollama.com/library/tev1",
-      "status": "active",
-      "availability": "local",
-      "capabilities": [
-        "thinking",
-        "tools"
-      ],
-      "applications": [],
-      "pulls": 271000,
-      "tag_count": 13,
-      "source_updated_at": "2026-10-14T02:24:00Z",
-      "parameter_sizes": [
-        "0.8b",
-        "4b"
-      ],
-      "min_download_size_bytes": 797000000,
-      "max_download_size_bytes": 8700000000,
-      "max_context_window": 256000,
-      "categories": [
-        "chat",
-        "tools",
-        "reasoning"
-      ],
-      "input_modalities": [
-        "text"
-      ],
-      "quantizations": [
-        "BF16",
-        "MXFP8",
-        "NVFP4",
-        "Q4_K_M",
-        "Q8_0"
-      ],
-      "local_variant_count": 13,
-      "cloud_variant_count": 0,
-      "default_variant": null,
-      "smallest_local_variant": {
-        "ref": "tev1:0.8b-mxfp8",
-        "tag": "0.8b-mxfp8",
-        "digest": "c96262240cf8",
-        "availability": "local",
-        "download_size_bytes": 797000000,
-        "parameter": {
-          "raw": "0.8b",
-          "total_billion": 0.8,
-          "active_billion": null
-        },
-        "quantization": "MXFP8",
-        "context_window": 256000,
-        "input_modalities": [
-          "text"
-        ],
-        "source_updated_at": null,
-        "is_default": false
-      },
-      "cloud_variant": null,
-      "family": null,
-      "license": null
-    },
-    {
       "slug": "cogito-2.1",
       "name": "cogito-2.1",
       "description": "The Cogito v2.1 LLMs are instruction tuned generative models. All models are released under MIT license for commercial use.",
@@ -18332,7 +18332,7 @@
       "availability": "local",
       "capabilities": [],
       "applications": [],
-      "pulls": 270400,
+      "pulls": 271000,
       "tag_count": 5,
       "source_updated_at": "2025-11-19T18:22:00Z",
       "parameter_sizes": [
@@ -18403,7 +18403,7 @@
         "tools"
       ],
       "applications": [],
-      "pulls": 263100,
+      "pulls": 264600,
       "tag_count": 4,
       "source_updated_at": "2025-12-18T07:03:00Z",
       "parameter_sizes": [
@@ -18480,7 +18480,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 251700,
+      "pulls": 254000,
       "tag_count": 7,
       "source_updated_at": "2026-11-09T23:18:00Z",
       "parameter_sizes": [
@@ -18552,7 +18552,7 @@
       "availability": "local",
       "capabilities": [],
       "applications": [],
-      "pulls": 246000,
+      "pulls": 246300,
       "tag_count": 5,
       "source_updated_at": "2024-12-04T08:14:00Z",
       "parameter_sizes": [
@@ -18629,7 +18629,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 239300,
+      "pulls": 241000,
       "tag_count": 8,
       "source_updated_at": "2026-08-28T18:53:00Z",
       "parameter_sizes": [],
@@ -18706,7 +18706,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 230200,
+      "pulls": 232000,
       "tag_count": 9,
       "source_updated_at": "2026-10-19T02:20:00Z",
       "parameter_sizes": [
@@ -18780,7 +18780,7 @@
       "availability": "local",
       "capabilities": [],
       "applications": [],
-      "pulls": 229100,
+      "pulls": 231400,
       "tag_count": 14,
       "source_updated_at": "2026-10-24T17:45:00Z",
       "parameter_sizes": [
@@ -18853,7 +18853,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 228600,
+      "pulls": 229100,
       "tag_count": 5,
       "source_updated_at": "2025-02-28T21:28:00Z",
       "parameter_sizes": [
@@ -18926,7 +18926,7 @@
         "vision"
       ],
       "applications": [],
-      "pulls": 209300,
+      "pulls": 212600,
       "tag_count": 9,
       "source_updated_at": "2026-10-14T02:23:00Z",
       "parameter_sizes": [
@@ -19013,7 +19013,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 206800,
+      "pulls": 211300,
       "tag_count": 9,
       "source_updated_at": "2026-10-29T01:43:00Z",
       "parameter_sizes": [
@@ -19096,7 +19096,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 205900,
+      "pulls": 207400,
       "tag_count": 7,
       "source_updated_at": "2026-08-31T20:58:00Z",
       "parameter_sizes": [],
@@ -19172,7 +19172,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 200500,
+      "pulls": 201000,
       "tag_count": 3,
       "source_updated_at": "2025-10-29T02:04:00Z",
       "parameter_sizes": [
@@ -19251,7 +19251,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 184800,
+      "pulls": 190400,
       "tag_count": 17,
       "source_updated_at": "2026-12-15T00:59:00Z",
       "parameter_sizes": [
@@ -19324,6 +19324,91 @@
       "license": null
     },
     {
+      "slug": "muse-glimmer-1.5",
+      "name": "muse-glimmer-1.5",
+      "description": "Meta's open model for coding and agents that runs on a single 24 GB GPU or a 32 GB Mac, with image input and a 1M-token context.",
+      "source_url": "https://ollama.com/library/muse-glimmer-1.5",
+      "status": "active",
+      "availability": "local",
+      "capabilities": [
+        "thinking",
+        "tools",
+        "vision"
+      ],
+      "applications": [
+        "Claude Code",
+        "Hermes Agent",
+        "OpenClaw",
+        "OpenCode"
+      ],
+      "pulls": 185700,
+      "tag_count": 6,
+      "source_updated_at": "2026-12-19T08:04:00Z",
+      "parameter_sizes": [
+        "30b"
+      ],
+      "min_download_size_bytes": 19000000000,
+      "max_download_size_bytes": 65000000000,
+      "max_context_window": 1000000,
+      "categories": [
+        "chat",
+        "coding",
+        "vision",
+        "tools",
+        "reasoning"
+      ],
+      "input_modalities": [
+        "image",
+        "text"
+      ],
+      "quantizations": [
+        "BF16",
+        "NVFP4",
+        "Q4_K"
+      ],
+      "local_variant_count": 6,
+      "cloud_variant_count": 0,
+      "default_variant": {
+        "ref": "muse-glimmer-1.5:latest",
+        "tag": "latest",
+        "digest": "f43e38a7abe8",
+        "availability": "local",
+        "download_size_bytes": 19000000000,
+        "parameter": null,
+        "quantization": null,
+        "context_window": 1000000,
+        "input_modalities": [
+          "text",
+          "image"
+        ],
+        "source_updated_at": null,
+        "is_default": true
+      },
+      "smallest_local_variant": {
+        "ref": "muse-glimmer-1.5:30b",
+        "tag": "30b",
+        "digest": "f43e38a7abe8",
+        "availability": "local",
+        "download_size_bytes": 19000000000,
+        "parameter": {
+          "raw": "30b",
+          "total_billion": 30.0,
+          "active_billion": null
+        },
+        "quantization": null,
+        "context_window": 1000000,
+        "input_modalities": [
+          "text",
+          "image"
+        ],
+        "source_updated_at": null,
+        "is_default": false
+      },
+      "cloud_variant": null,
+      "family": null,
+      "license": null
+    },
+    {
       "slug": "nemotron-3-ultra",
       "name": "nemotron-3-ultra",
       "description": "NVIDIA Nemotron 3 Ultra is built for high-throughput reasoning and long-running agent workflows.",
@@ -19340,7 +19425,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 182400,
+      "pulls": 183200,
       "tag_count": 1,
       "source_updated_at": "2026-06-04T00:00:00Z",
       "parameter_sizes": [],
@@ -19404,7 +19489,7 @@
         "vision"
       ],
       "applications": [],
-      "pulls": 176000,
+      "pulls": 178300,
       "tag_count": 7,
       "source_updated_at": "2026-10-27T16:56:00Z",
       "parameter_sizes": [
@@ -19467,7 +19552,7 @@
         "tools"
       ],
       "applications": [],
-      "pulls": 174200,
+      "pulls": 176700,
       "tag_count": 8,
       "source_updated_at": "2026-10-14T02:23:00Z",
       "parameter_sizes": [
@@ -19534,7 +19619,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 170800,
+      "pulls": 173000,
       "tag_count": 7,
       "source_updated_at": "2026-10-22T19:36:00Z",
       "parameter_sizes": [
@@ -19610,7 +19695,7 @@
         "vision"
       ],
       "applications": [],
-      "pulls": 163700,
+      "pulls": 165900,
       "tag_count": 5,
       "source_updated_at": "2026-10-14T02:23:00Z",
       "parameter_sizes": [
@@ -19668,7 +19753,7 @@
       "availability": "local",
       "capabilities": [],
       "applications": [],
-      "pulls": 162300,
+      "pulls": 163600,
       "tag_count": 5,
       "source_updated_at": "2026-10-13T02:56:00Z",
       "parameter_sizes": [
@@ -19715,77 +19800,63 @@
       "license": null
     },
     {
-      "slug": "kimi-k3",
-      "name": "kimi-k3",
-      "description": "Kimi K3 is an open-weight, native multimodal agentic model and our most capable model to date.",
-      "source_url": "https://ollama.com/library/kimi-k3",
+      "slug": "autotrust-jev",
+      "name": "autotrust-jev",
+      "description": "AutoTrust’s decision models return choices, yes/no probabilities, and ratings for the questions you supply",
+      "source_url": "https://ollama.com/library/autotrust-jev",
       "status": "active",
-      "availability": "cloud",
+      "availability": "local",
       "capabilities": [
-        "thinking",
-        "tools",
         "vision"
       ],
-      "applications": [
-        "Claude Code",
-        "Hermes Agent",
-        "OpenClaw",
-        "OpenCode"
+      "applications": [],
+      "pulls": 150300,
+      "tag_count": 11,
+      "source_updated_at": "2026-11-04T23:26:00Z",
+      "parameter_sizes": [
+        "9b",
+        "35b",
+        "27b"
       ],
-      "pulls": 148900,
-      "tag_count": 1,
-      "source_updated_at": "2026-07-27T15:53:00Z",
-      "parameter_sizes": [],
-      "min_download_size_bytes": null,
-      "max_download_size_bytes": null,
-      "max_context_window": 1000000,
+      "min_download_size_bytes": 8000000000,
+      "max_download_size_bytes": 39000000000,
+      "max_context_window": 256000,
       "categories": [
         "chat",
-        "coding",
-        "vision",
-        "tools",
-        "reasoning"
+        "vision"
       ],
       "input_modalities": [
         "image",
         "text"
       ],
-      "quantizations": [],
-      "local_variant_count": 0,
-      "cloud_variant_count": 1,
-      "default_variant": {
-        "ref": "kimi-k3:cloud",
-        "tag": "cloud",
-        "digest": "a399e41d21c0",
-        "availability": "cloud",
-        "download_size_bytes": null,
-        "parameter": null,
-        "quantization": null,
-        "context_window": 1000000,
+      "quantizations": [
+        "BF16",
+        "MXFP8",
+        "NVFP4"
+      ],
+      "local_variant_count": 11,
+      "cloud_variant_count": 0,
+      "default_variant": null,
+      "smallest_local_variant": {
+        "ref": "autotrust-jev:9b-nvfp4",
+        "tag": "9b-nvfp4",
+        "digest": "454a99f93908",
+        "availability": "local",
+        "download_size_bytes": 8000000000,
+        "parameter": {
+          "raw": "9b",
+          "total_billion": 9.0,
+          "active_billion": null
+        },
+        "quantization": "NVFP4",
+        "context_window": 256000,
         "input_modalities": [
-          "text",
-          "image"
+          "text"
         ],
         "source_updated_at": null,
-        "is_default": true
+        "is_default": false
       },
-      "smallest_local_variant": null,
-      "cloud_variant": {
-        "ref": "kimi-k3:cloud",
-        "tag": "cloud",
-        "digest": "a399e41d21c0",
-        "availability": "cloud",
-        "download_size_bytes": null,
-        "parameter": null,
-        "quantization": null,
-        "context_window": 1000000,
-        "input_modalities": [
-          "text",
-          "image"
-        ],
-        "source_updated_at": null,
-        "is_default": true
-      },
+      "cloud_variant": null,
       "family": null,
       "license": null
     },
@@ -19800,7 +19871,7 @@
         "vision"
       ],
       "applications": [],
-      "pulls": 148500,
+      "pulls": 149900,
       "tag_count": 13,
       "source_updated_at": "2026-06-02T07:54:00Z",
       "parameter_sizes": [
@@ -19873,73 +19944,12 @@
       "license": null
     },
     {
-      "slug": "autotrust-jev",
-      "name": "autotrust-jev",
-      "description": "AutoTrust’s decision models return choices, yes/no probabilities, and ratings for the questions you supply",
-      "source_url": "https://ollama.com/library/autotrust-jev",
+      "slug": "kimi-k3",
+      "name": "kimi-k3",
+      "description": "Kimi K3 is an open-weight, native multimodal agentic model and our most capable model to date.",
+      "source_url": "https://ollama.com/library/kimi-k3",
       "status": "active",
-      "availability": "local",
-      "capabilities": [
-        "vision"
-      ],
-      "applications": [],
-      "pulls": 147600,
-      "tag_count": 11,
-      "source_updated_at": "2026-11-04T23:26:00Z",
-      "parameter_sizes": [
-        "9b",
-        "35b",
-        "27b"
-      ],
-      "min_download_size_bytes": 8000000000,
-      "max_download_size_bytes": 39000000000,
-      "max_context_window": 256000,
-      "categories": [
-        "chat",
-        "vision"
-      ],
-      "input_modalities": [
-        "image",
-        "text"
-      ],
-      "quantizations": [
-        "BF16",
-        "MXFP8",
-        "NVFP4"
-      ],
-      "local_variant_count": 11,
-      "cloud_variant_count": 0,
-      "default_variant": null,
-      "smallest_local_variant": {
-        "ref": "autotrust-jev:9b-nvfp4",
-        "tag": "9b-nvfp4",
-        "digest": "454a99f93908",
-        "availability": "local",
-        "download_size_bytes": 8000000000,
-        "parameter": {
-          "raw": "9b",
-          "total_billion": 9.0,
-          "active_billion": null
-        },
-        "quantization": "NVFP4",
-        "context_window": 256000,
-        "input_modalities": [
-          "text"
-        ],
-        "source_updated_at": null,
-        "is_default": false
-      },
-      "cloud_variant": null,
-      "family": null,
-      "license": null
-    },
-    {
-      "slug": "muse-glimmer-1.5",
-      "name": "muse-glimmer-1.5",
-      "description": "Meta's open model for coding and agents that runs on a single 24 GB GPU or a 32 GB Mac, with image input and a 1M-token context.",
-      "source_url": "https://ollama.com/library/muse-glimmer-1.5",
-      "status": "active",
-      "availability": "local",
+      "availability": "cloud",
       "capabilities": [
         "thinking",
         "tools",
@@ -19951,14 +19961,12 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 145300,
-      "tag_count": 6,
-      "source_updated_at": "2026-12-19T08:04:00Z",
-      "parameter_sizes": [
-        "30b"
-      ],
-      "min_download_size_bytes": 19000000000,
-      "max_download_size_bytes": 65000000000,
+      "pulls": 149700,
+      "tag_count": 1,
+      "source_updated_at": "2026-07-27T15:53:00Z",
+      "parameter_sizes": [],
+      "min_download_size_bytes": null,
+      "max_download_size_bytes": null,
       "max_context_window": 1000000,
       "categories": [
         "chat",
@@ -19971,19 +19979,15 @@
         "image",
         "text"
       ],
-      "quantizations": [
-        "BF16",
-        "NVFP4",
-        "Q4_K"
-      ],
-      "local_variant_count": 6,
-      "cloud_variant_count": 0,
+      "quantizations": [],
+      "local_variant_count": 0,
+      "cloud_variant_count": 1,
       "default_variant": {
-        "ref": "muse-glimmer-1.5:latest",
-        "tag": "latest",
-        "digest": "f43e38a7abe8",
-        "availability": "local",
-        "download_size_bytes": 19000000000,
+        "ref": "kimi-k3:cloud",
+        "tag": "cloud",
+        "digest": "a399e41d21c0",
+        "availability": "cloud",
+        "download_size_bytes": null,
         "parameter": null,
         "quantization": null,
         "context_window": 1000000,
@@ -19994,17 +19998,14 @@
         "source_updated_at": null,
         "is_default": true
       },
-      "smallest_local_variant": {
-        "ref": "muse-glimmer-1.5:30b",
-        "tag": "30b",
-        "digest": "f43e38a7abe8",
-        "availability": "local",
-        "download_size_bytes": 19000000000,
-        "parameter": {
-          "raw": "30b",
-          "total_billion": 30.0,
-          "active_billion": null
-        },
+      "smallest_local_variant": null,
+      "cloud_variant": {
+        "ref": "kimi-k3:cloud",
+        "tag": "cloud",
+        "digest": "a399e41d21c0",
+        "availability": "cloud",
+        "download_size_bytes": null,
+        "parameter": null,
         "quantization": null,
         "context_window": 1000000,
         "input_modalities": [
@@ -20012,9 +20013,8 @@
           "image"
         ],
         "source_updated_at": null,
-        "is_default": false
+        "is_default": true
       },
-      "cloud_variant": null,
       "family": null,
       "license": null
     },
@@ -20030,7 +20030,7 @@
         "vision"
       ],
       "applications": [],
-      "pulls": 144000,
+      "pulls": 146300,
       "tag_count": 8,
       "source_updated_at": "2026-10-27T16:56:00Z",
       "parameter_sizes": [
@@ -20093,7 +20093,7 @@
         "vision"
       ],
       "applications": [],
-      "pulls": 144000,
+      "pulls": 146200,
       "tag_count": 7,
       "source_updated_at": "2026-12-03T20:55:00Z",
       "parameter_sizes": [
@@ -20175,7 +20175,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 141300,
+      "pulls": 143300,
       "tag_count": 8,
       "source_updated_at": "2026-10-29T01:59:00Z",
       "parameter_sizes": [
@@ -20261,7 +20261,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 124700,
+      "pulls": 126100,
       "tag_count": 7,
       "source_updated_at": "2026-06-18T01:39:00Z",
       "parameter_sizes": [],
@@ -20338,7 +20338,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 120500,
+      "pulls": 122800,
       "tag_count": 9,
       "source_updated_at": "2026-10-29T01:50:00Z",
       "parameter_sizes": [
@@ -20419,7 +20419,7 @@
         "vision"
       ],
       "applications": [],
-      "pulls": 114700,
+      "pulls": 115900,
       "tag_count": 13,
       "source_updated_at": "2026-06-02T08:02:00Z",
       "parameter_sizes": [
@@ -20506,7 +20506,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 103700,
+      "pulls": 108700,
       "tag_count": 18,
       "source_updated_at": "2026-12-03T07:01:00Z",
       "parameter_sizes": [
@@ -20596,7 +20596,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 101700,
+      "pulls": 103700,
       "tag_count": 8,
       "source_updated_at": "2026-10-29T01:55:00Z",
       "parameter_sizes": [
@@ -20673,7 +20673,7 @@
         "vision"
       ],
       "applications": [],
-      "pulls": 101600,
+      "pulls": 103400,
       "tag_count": 5,
       "source_updated_at": "2026-11-03T20:39:00Z",
       "parameter_sizes": [
@@ -20723,6 +20723,67 @@
       "license": null
     },
     {
+      "slug": "pplx-decider",
+      "name": "pplx-decider",
+      "description": "pplx-decider is a 27B decision model from Perplexity, fine-tuned from Qwen3.8-27B",
+      "source_url": "https://ollama.com/library/pplx-decider",
+      "status": "active",
+      "availability": "local",
+      "capabilities": [
+        "vision"
+      ],
+      "applications": [],
+      "pulls": 102800,
+      "tag_count": 6,
+      "source_updated_at": "2026-10-17T22:30:00Z",
+      "parameter_sizes": [
+        "27b"
+      ],
+      "min_download_size_bytes": 17000000000,
+      "max_download_size_bytes": 52000000000,
+      "max_context_window": 256000,
+      "categories": [
+        "chat",
+        "vision"
+      ],
+      "input_modalities": [
+        "image",
+        "text"
+      ],
+      "quantizations": [
+        "BF16",
+        "MXFP8",
+        "NVFP4",
+        "Q4_K_M"
+      ],
+      "local_variant_count": 6,
+      "cloud_variant_count": 0,
+      "default_variant": null,
+      "smallest_local_variant": {
+        "ref": "pplx-decider:27b",
+        "tag": "27b",
+        "digest": "733585a9ebb6",
+        "availability": "local",
+        "download_size_bytes": 17000000000,
+        "parameter": {
+          "raw": "27b",
+          "total_billion": 27.0,
+          "active_billion": null
+        },
+        "quantization": null,
+        "context_window": 256000,
+        "input_modalities": [
+          "text",
+          "image"
+        ],
+        "source_updated_at": null,
+        "is_default": false
+      },
+      "cloud_variant": null,
+      "family": null,
+      "license": null
+    },
+    {
       "slug": "beam",
       "name": "beam",
       "description": "Beam is an open model by Reflection designed to deliver strong performance for areas such as agentic tool use, coding and general reasoning with an emphasis on token efficient usage.",
@@ -20739,7 +20800,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 101500,
+      "pulls": 102200,
       "tag_count": 1,
       "source_updated_at": "2026-10-16T13:00:00Z",
       "parameter_sizes": [],
@@ -20793,67 +20854,6 @@
       "license": null
     },
     {
-      "slug": "pplx-decider",
-      "name": "pplx-decider",
-      "description": "pplx-decider is a 27B decision model from Perplexity, fine-tuned from Qwen3.8-27B",
-      "source_url": "https://ollama.com/library/pplx-decider",
-      "status": "active",
-      "availability": "local",
-      "capabilities": [
-        "vision"
-      ],
-      "applications": [],
-      "pulls": 101300,
-      "tag_count": 6,
-      "source_updated_at": "2026-10-17T22:30:00Z",
-      "parameter_sizes": [
-        "27b"
-      ],
-      "min_download_size_bytes": 17000000000,
-      "max_download_size_bytes": 52000000000,
-      "max_context_window": 256000,
-      "categories": [
-        "chat",
-        "vision"
-      ],
-      "input_modalities": [
-        "image",
-        "text"
-      ],
-      "quantizations": [
-        "BF16",
-        "MXFP8",
-        "NVFP4",
-        "Q4_K_M"
-      ],
-      "local_variant_count": 6,
-      "cloud_variant_count": 0,
-      "default_variant": null,
-      "smallest_local_variant": {
-        "ref": "pplx-decider:27b",
-        "tag": "27b",
-        "digest": "733585a9ebb6",
-        "availability": "local",
-        "download_size_bytes": 17000000000,
-        "parameter": {
-          "raw": "27b",
-          "total_billion": 27.0,
-          "active_billion": null
-        },
-        "quantization": null,
-        "context_window": 256000,
-        "input_modalities": [
-          "text",
-          "image"
-        ],
-        "source_updated_at": null,
-        "is_default": false
-      },
-      "cloud_variant": null,
-      "family": null,
-      "license": null
-    },
-    {
       "slug": "nemotron-3.5-super",
       "name": "nemotron-3.5-super",
       "description": "Nemotron 3.5 Super is NVIDIA’s vision-language model for coding, reasoning, tool use, and document understanding",
@@ -20871,7 +20871,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 94300,
+      "pulls": 96500,
       "tag_count": 10,
       "source_updated_at": "2026-12-21T17:00:00Z",
       "parameter_sizes": [
@@ -20965,7 +20965,7 @@
       "availability": "local",
       "capabilities": [],
       "applications": [],
-      "pulls": 89500,
+      "pulls": 91900,
       "tag_count": 16,
       "source_updated_at": "2026-10-17T22:28:00Z",
       "parameter_sizes": [
@@ -21027,7 +21027,7 @@
         "embedding"
       ],
       "applications": [],
-      "pulls": 86500,
+      "pulls": 88600,
       "tag_count": 7,
       "source_updated_at": "2026-10-16T16:16:00Z",
       "parameter_sizes": [
@@ -21091,7 +21091,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 80600,
+      "pulls": 81400,
       "tag_count": 1,
       "source_updated_at": "2026-10-19T16:00:00Z",
       "parameter_sizes": [],
@@ -21165,7 +21165,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 79100,
+      "pulls": 80000,
       "tag_count": 16,
       "source_updated_at": "2026-06-10T21:07:00Z",
       "parameter_sizes": [
@@ -21262,7 +21262,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 77900,
+      "pulls": 79000,
       "tag_count": 1,
       "source_updated_at": "2026-12-01T16:00:00Z",
       "parameter_sizes": [],
@@ -21336,7 +21336,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 75400,
+      "pulls": 76600,
       "tag_count": 7,
       "source_updated_at": "2026-07-25T18:19:00Z",
       "parameter_sizes": [],
@@ -21407,7 +21407,7 @@
         "tools"
       ],
       "applications": [],
-      "pulls": 74100,
+      "pulls": 75900,
       "tag_count": 8,
       "source_updated_at": "2026-10-13T00:39:00Z",
       "parameter_sizes": [
@@ -21475,7 +21475,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 67000,
+      "pulls": 68300,
       "tag_count": 1,
       "source_updated_at": "2026-11-04T16:00:00Z",
       "parameter_sizes": [],
@@ -21533,6 +21533,86 @@
       "license": null
     },
     {
+      "slug": "mistral-5-nano",
+      "name": "mistral-5-nano",
+      "description": "Mistral's 95B open-weight model with 6.7B active parameters, a 1M-token context and text and image input.",
+      "source_url": "https://ollama.com/library/mistral-5-nano",
+      "status": "active",
+      "availability": "local",
+      "capabilities": [
+        "thinking",
+        "tools"
+      ],
+      "applications": [
+        "Claude Code",
+        "Hermes Agent",
+        "OpenClaw",
+        "OpenCode"
+      ],
+      "pulls": 67900,
+      "tag_count": 7,
+      "source_updated_at": "2026-12-19T00:33:00Z",
+      "parameter_sizes": [
+        "95b-a7b"
+      ],
+      "min_download_size_bytes": 53000000000,
+      "max_download_size_bytes": 60000000000,
+      "max_context_window": 1000000,
+      "categories": [
+        "chat",
+        "coding",
+        "tools",
+        "reasoning"
+      ],
+      "input_modalities": [
+        "text"
+      ],
+      "quantizations": [
+        "BF16",
+        "NVFP4",
+        "Q4_K_M"
+      ],
+      "local_variant_count": 7,
+      "cloud_variant_count": 0,
+      "default_variant": {
+        "ref": "mistral-5-nano:latest",
+        "tag": "latest",
+        "digest": "7d7ca8fe1062",
+        "availability": "local",
+        "download_size_bytes": null,
+        "parameter": null,
+        "quantization": null,
+        "context_window": 1000000,
+        "input_modalities": [
+          "text"
+        ],
+        "source_updated_at": null,
+        "is_default": true
+      },
+      "smallest_local_variant": {
+        "ref": "mistral-5-nano:95b-a7b-q4_K_M",
+        "tag": "95b-a7b-q4_K_M",
+        "digest": "2b1be44154eb",
+        "availability": "local",
+        "download_size_bytes": 53000000000,
+        "parameter": {
+          "raw": "95b-a7b",
+          "total_billion": 95.0,
+          "active_billion": 7.0
+        },
+        "quantization": "Q4_K_M",
+        "context_window": 1000000,
+        "input_modalities": [
+          "text"
+        ],
+        "source_updated_at": null,
+        "is_default": false
+      },
+      "cloud_variant": null,
+      "family": null,
+      "license": null
+    },
+    {
       "slug": "mistral-large-4",
       "name": "mistral-large-4",
       "description": "Mistral Large 4 is Mistral's open-weight, general-purpose multimodal model. Its granular Mixture-of-Experts design activates 52B of 1.05T total parameters, with a 1.6B vision encoder handling images.",
@@ -21550,7 +21630,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 62100,
+      "pulls": 63000,
       "tag_count": 1,
       "source_updated_at": "2026-10-06T13:00:00Z",
       "parameter_sizes": [],
@@ -21624,7 +21704,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 58900,
+      "pulls": 62900,
       "tag_count": 7,
       "source_updated_at": "2026-12-02T15:25:00Z",
       "parameter_sizes": [
@@ -21688,86 +21768,6 @@
       "license": null
     },
     {
-      "slug": "mistral-5-nano",
-      "name": "mistral-5-nano",
-      "description": "Mistral's 95B open-weight model with 6.7B active parameters, a 1M-token context and text and image input.",
-      "source_url": "https://ollama.com/library/mistral-5-nano",
-      "status": "active",
-      "availability": "local",
-      "capabilities": [
-        "thinking",
-        "tools"
-      ],
-      "applications": [
-        "Claude Code",
-        "Hermes Agent",
-        "OpenClaw",
-        "OpenCode"
-      ],
-      "pulls": 53500,
-      "tag_count": 7,
-      "source_updated_at": "2026-12-19T00:33:00Z",
-      "parameter_sizes": [
-        "95b-a7b"
-      ],
-      "min_download_size_bytes": 53000000000,
-      "max_download_size_bytes": 60000000000,
-      "max_context_window": 1000000,
-      "categories": [
-        "chat",
-        "coding",
-        "tools",
-        "reasoning"
-      ],
-      "input_modalities": [
-        "text"
-      ],
-      "quantizations": [
-        "BF16",
-        "NVFP4",
-        "Q4_K_M"
-      ],
-      "local_variant_count": 7,
-      "cloud_variant_count": 0,
-      "default_variant": {
-        "ref": "mistral-5-nano:latest",
-        "tag": "latest",
-        "digest": "7d7ca8fe1062",
-        "availability": "local",
-        "download_size_bytes": null,
-        "parameter": null,
-        "quantization": null,
-        "context_window": 1000000,
-        "input_modalities": [
-          "text"
-        ],
-        "source_updated_at": null,
-        "is_default": true
-      },
-      "smallest_local_variant": {
-        "ref": "mistral-5-nano:95b-a7b-q4_K_M",
-        "tag": "95b-a7b-q4_K_M",
-        "digest": "2b1be44154eb",
-        "availability": "local",
-        "download_size_bytes": 53000000000,
-        "parameter": {
-          "raw": "95b-a7b",
-          "total_billion": 95.0,
-          "active_billion": 7.0
-        },
-        "quantization": "Q4_K_M",
-        "context_window": 1000000,
-        "input_modalities": [
-          "text"
-        ],
-        "source_updated_at": null,
-        "is_default": false
-      },
-      "cloud_variant": null,
-      "family": null,
-      "license": null
-    },
-    {
       "slug": "nemotron-3.5-decision",
       "name": "nemotron-3.5-decision",
       "description": "NVIDIA's open 8B decision model returns choices, yes/no probabilities, and scores for the questions you supply",
@@ -21776,7 +21776,7 @@
       "availability": "local",
       "capabilities": [],
       "applications": [],
-      "pulls": 46600,
+      "pulls": 49200,
       "tag_count": 6,
       "source_updated_at": "2026-12-16T19:37:00Z",
       "parameter_sizes": [
@@ -21839,7 +21839,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 44800,
+      "pulls": 45500,
       "tag_count": 1,
       "source_updated_at": "2026-10-15T09:00:00Z",
       "parameter_sizes": [],
@@ -21914,7 +21914,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 37500,
+      "pulls": 38900,
       "tag_count": 4,
       "source_updated_at": "2026-12-19T00:26:00Z",
       "parameter_sizes": [
@@ -22005,7 +22005,7 @@
         "vision"
       ],
       "applications": [],
-      "pulls": 34000,
+      "pulls": 38200,
       "tag_count": 21,
       "source_updated_at": "2026-12-17T23:05:00Z",
       "parameter_sizes": [
@@ -22083,7 +22083,7 @@
         "vision"
       ],
       "applications": [],
-      "pulls": 33800,
+      "pulls": 38000,
       "tag_count": 9,
       "source_updated_at": "2026-12-17T17:54:00Z",
       "parameter_sizes": [
@@ -22169,7 +22169,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 31700,
+      "pulls": 32500,
       "tag_count": 1,
       "source_updated_at": "2026-09-22T16:00:00Z",
       "parameter_sizes": [],
@@ -22244,7 +22244,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 30000,
+      "pulls": 30700,
       "tag_count": 1,
       "source_updated_at": "2026-09-22T16:00:00Z",
       "parameter_sizes": [],
@@ -22319,7 +22319,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 24400,
+      "pulls": 25100,
       "tag_count": 1,
       "source_updated_at": "2026-11-19T23:00:00Z",
       "parameter_sizes": [],
@@ -22389,7 +22389,7 @@
         "vision"
       ],
       "applications": [],
-      "pulls": 21900,
+      "pulls": 24100,
       "tag_count": 9,
       "source_updated_at": "2026-12-15T23:16:00Z",
       "parameter_sizes": [
@@ -22442,76 +22442,6 @@
       "license": null
     },
     {
-      "slug": "ergo",
-      "name": "ergo",
-      "description": "Amazon's frontier open-weights model for software engineering and agentic workflows.",
-      "source_url": "https://ollama.com/library/ergo",
-      "status": "active",
-      "availability": "cloud",
-      "capabilities": [
-        "thinking",
-        "tools"
-      ],
-      "applications": [
-        "Claude Code",
-        "Hermes Agent",
-        "OpenClaw",
-        "OpenCode"
-      ],
-      "pulls": 20700,
-      "tag_count": 1,
-      "source_updated_at": "2026-12-01T17:00:00Z",
-      "parameter_sizes": [],
-      "min_download_size_bytes": null,
-      "max_download_size_bytes": null,
-      "max_context_window": 1000000,
-      "categories": [
-        "chat",
-        "coding",
-        "tools",
-        "reasoning"
-      ],
-      "input_modalities": [
-        "text"
-      ],
-      "quantizations": [],
-      "local_variant_count": 0,
-      "cloud_variant_count": 1,
-      "default_variant": {
-        "ref": "ergo:cloud",
-        "tag": "cloud",
-        "digest": "c4f89ed368a1",
-        "availability": "cloud",
-        "download_size_bytes": null,
-        "parameter": null,
-        "quantization": null,
-        "context_window": 1000000,
-        "input_modalities": [
-          "text"
-        ],
-        "source_updated_at": null,
-        "is_default": true
-      },
-      "smallest_local_variant": null,
-      "cloud_variant": {
-        "ref": "ergo:cloud",
-        "tag": "cloud",
-        "digest": "c4f89ed368a1",
-        "availability": "cloud",
-        "download_size_bytes": null,
-        "parameter": null,
-        "quantization": null,
-        "context_window": 1000000,
-        "input_modalities": [
-          "text"
-        ],
-        "source_updated_at": null,
-        "is_default": true
-      },
-      "family": null,
-      "license": null
-    },
-    {
       "slug": "mistral-5-flash",
       "name": "mistral-5-flash",
       "description": "Mistral's 422B open-weight model for agentic and coding work, with 24.1B active parameters, a 1M-token context and text and image input.",
@@ -22528,7 +22458,7 @@
         "OpenClaw",
         "OpenCode"
       ],
-      "pulls": 18800,
+      "pulls": 22200,
       "tag_count": 7,
       "source_updated_at": "2026-12-19T00:26:00Z",
       "parameter_sizes": [
@@ -22592,6 +22522,76 @@
       "license": null
     },
     {
+      "slug": "ergo",
+      "name": "ergo",
+      "description": "Amazon's frontier open-weights model for software engineering and agentic workflows.",
+      "source_url": "https://ollama.com/library/ergo",
+      "status": "active",
+      "availability": "cloud",
+      "capabilities": [
+        "thinking",
+        "tools"
+      ],
+      "applications": [
+        "Claude Code",
+        "Hermes Agent",
+        "OpenClaw",
+        "OpenCode"
+      ],
+      "pulls": 21500,
+      "tag_count": 1,
+      "source_updated_at": "2026-12-01T17:00:00Z",
+      "parameter_sizes": [],
+      "min_download_size_bytes": null,
+      "max_download_size_bytes": null,
+      "max_context_window": 1000000,
+      "categories": [
+        "chat",
+        "coding",
+        "tools",
+        "reasoning"
+      ],
+      "input_modalities": [
+        "text"
+      ],
+      "quantizations": [],
+      "local_variant_count": 0,
+      "cloud_variant_count": 1,
+      "default_variant": {
+        "ref": "ergo:cloud",
+        "tag": "cloud",
+        "digest": "c4f89ed368a1",
+        "availability": "cloud",
+        "download_size_bytes": null,
+        "parameter": null,
+        "quantization": null,
+        "context_window": 1000000,
+        "input_modalities": [
+          "text"
+        ],
+        "source_updated_at": null,
+        "is_default": true
+      },
+      "smallest_local_variant": null,
+      "cloud_variant": {
+        "ref": "ergo:cloud",
+        "tag": "cloud",
+        "digest": "c4f89ed368a1",
+        "availability": "cloud",
+        "download_size_bytes": null,
+        "parameter": null,
+        "quantization": null,
+        "context_window": 1000000,
+        "input_modalities": [
+          "text"
+        ],
+        "source_updated_at": null,
+        "is_default": true
+      },
+      "family": null,
+      "license": null
+    },
+    {
       "slug": "d3.1-nano",
       "name": "d3.1-nano",
       "description": "A 2.2B decision model from Semantic Router Labs that answers multiple-choice, yes-or-no and rating questions about text and images.",
@@ -22602,7 +22602,7 @@
         "vision"
       ],
       "applications": [],
-      "pulls": 16800,
+      "pulls": 18800,
       "tag_count": 4,
       "source_updated_at": "2026-12-14T23:57:00Z",
       "parameter_sizes": [
